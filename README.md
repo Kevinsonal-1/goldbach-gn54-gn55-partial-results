@@ -1,5 +1,9 @@
 # Goldbach · GN53–GN55 阶段研究档案
 
+## GN53 与 GN54 正向增补 · 2027-01-01
+
+[逐点 P₂、任意保半的多组互素选择与冲突定理](research/2027-01-01-forward/README.md) · [约瑟夫的核空间交叉下界](research/2027-01-01-forward/josephus/README.md) · [来源和许可](research/2027-01-01-forward/SOURCES.md)
+
 ## GN54 · 2027-01-01 阶段增补
 
 [复核总览](research/2027-01-01/README.md) · [约瑟夫三种固定秩下界的失效样本与交叉修正](research/2027-01-01/josephus-refute/README.md) · [曲率链局部同余、双向深度和删点复算](research/2027-01-01/curvature/README.md)

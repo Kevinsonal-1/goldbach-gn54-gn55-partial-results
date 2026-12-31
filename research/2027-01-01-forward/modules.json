@@ -1,0 +1,5734 @@
+{
+ "audit9/Base9": {
+  "file": "gn53/9/Base9.lean",
+  "digest": "ee49f2811bc4e4852775d298eaa4d22efc031de794560728c453a51912464a7c",
+  "dependencies": [
+   "Mathlib",
+   "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradov"
+  ],
+  "queries": [
+   [
+    "AnalyticNumberTheory.PrimeDistribution.bombieriVinogradov_theta",
+    "propext,\n Classical.choice,\n Quot.sound"
+   ],
+   [
+    "Barycenter.BV.fits",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.middle_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.mass_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.tally5",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Scale10": {
+  "file": "gn53/10/Scale10.lean",
+  "digest": "84caacfc3379afd29b7c37878bdae3a2dae24e1141b2aac450747660fa0c7b44",
+  "dependencies": [
+   "audit9/Base9"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.step",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.decay_deep",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Dynamic10": {
+  "file": "gn53/10/Dynamic10.lean",
+  "digest": "1801c04a791ad93a7d814fdc9bd4c81ed339e4de80a29032e76b98ad1ca7e36a",
+  "dependencies": [
+   "audit10/Scale10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.dynamic",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Upper10": {
+  "file": "gn53/10/Upper10.lean",
+  "digest": "f1a56bd0432a07c982f24274e9ffc8cc20c71d65b6c602db71b3fb3e997160cf",
+  "dependencies": [
+   "audit10/Dynamic10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.short_upper",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Envelope10": {
+  "file": "gn53/10/Envelope10.lean",
+  "digest": "bca1126cc95e2ac3315e35941d511967fa00438a2e8d6d605ac19c5cd74339ac",
+  "dependencies": [
+   "audit10/Upper10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.price_eventual",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Abel10": {
+  "file": "gn53/10/Abel10.lean",
+  "digest": "0ca4de70c229d141a0116c7f4c7f7ed5ac1818ce2bf96e8d772a18a1872597fd",
+  "dependencies": [
+   "audit10/Envelope10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.cost_sum",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Rich10": {
+  "file": "gn53/10/Rich10.lean",
+  "digest": "f1580f9d1ea9e5210122ac2add93632c76ab883af57d47e49bdaca2de266a10e",
+  "dependencies": [
+   "audit10/Abel10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.Rich.fits",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Marks10": {
+  "file": "gn53/10/Marks10.lean",
+  "digest": "e5b7cd897b1a1049692a7b5fce4580ae4f32ff582bc65788a8543c271854a3dc",
+  "dependencies": [
+   "audit10/Rich10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.Rich.weighted_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.Rich.retain",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Precision10": {
+  "file": "gn53/10/Precision10.lean",
+  "digest": "698f0e79603580b58740cc943ac61ef60620904fff96add2b9ebe61a33a27a43",
+  "dependencies": [
+   "audit10/Dynamic10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.precise_eventual",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Sieve10": {
+  "file": "gn53/10/Sieve10.lean",
+  "digest": "0ebd8224ee499495afadbcb91e487c491af0b926e678b5185bd203ca3f3499a7",
+  "dependencies": [
+   "audit10/Precision10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.fits",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.middle_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.mass_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.tally4",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit9/Gain9": {
+  "file": "gn53/9/Gain9.lean",
+  "digest": "a3bb5d5cb854b49f080298d32500ebafe8cea9998d1a7f4a0ad19a0635826dc0",
+  "dependencies": [
+   "audit9/Base9"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.strong_floor",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Supply10": {
+  "file": "gn53/10/Supply10.lean",
+  "digest": "a67fb2bda64c342400bb9f2be711a415f146dc7ecd59b950967f5835bedb3b59",
+  "dependencies": [
+   "audit10/Sieve10",
+   "audit9/Gain9"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.supply",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit9/Core9": {
+  "file": "gn53/9/Core9.lean",
+  "digest": "32adae88c68c9ef87320a8798e704f95bb90ec917bbaefe28a2e5af6bb636a65",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.Radial.choose",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.first_level",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.from_local",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.append",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.trim",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.plain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.seven_chunk",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.exact_gain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.at_zero",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.at_pivot",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.local_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.rich_chunk",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.mixed",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.one_band",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.cheaper",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.upper_supply",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.fixed_patch",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.arithmetic",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.span_gap",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Tenth": {
+  "file": "gn53/10/Tenth.lean",
+  "digest": "f8ab59ce2d716d1643bc3d651d1bf94332a1a8099677af125734a9051e1554fa",
+  "dependencies": [
+   "audit10/Supply10",
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Four.long_supply",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Four.many_windows",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Four.pointwise_four",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/TripleSupply": {
+  "file": "gn53/10/TripleSupply.lean",
+  "digest": "b2a1a6b4ec0d45a887508086e814c4b17b0a74ec2cc3d1a2701168bdc016db2b",
+  "dependencies": [
+   "audit10/Marks10",
+   "audit9/Gain9"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.Rich.supply",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit10/Triple10": {
+  "file": "gn53/10/Triple10.lean",
+  "digest": "e040e714fb8c28e8ff668d75b2cc0bdcb1608b6bff8f3e732409d49bad99d7e9",
+  "dependencies": [
+   "audit10/TripleSupply",
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Three.long_supply",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Three.many_windows",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Three.pointwise_three",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Net11": {
+  "file": "gn53/11/Net11.lean",
+  "digest": "3885c43083114c1a42ca2c94f9fd7584baff1bd6e4ebc3e7f52d5bf4771e74e4",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.Net.slopes",
+    "propext, Quot.sound"
+   ]
+  ],
+  "pure": [
+   "GN53.Net.anchor"
+  ]
+ },
+ "audit11/Line11": {
+  "file": "gn53/11/Line11.lean",
+  "digest": "a40a3f38d415be6fd6916e232310b78df843fa2e743490797e328ef7abddc454",
+  "dependencies": [
+   "audit11/Net11"
+  ],
+  "queries": [
+   [
+    "GN53.Net.drop",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Net.slope",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Steps11": {
+  "file": "gn53/11/Steps11.lean",
+  "digest": "154ef42c54999c8d1b77cc95d063f2c52bcab111b3d54a3d86063683fc33ffad",
+  "dependencies": [
+   "audit11/Line11"
+  ],
+  "queries": [
+   [
+    "GN53.Net.upper_step",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Net.lower_step",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Est11": {
+  "file": "gn53/11/Est11.lean",
+  "digest": "ba5ef259c1004a9639b04dce8229db1cccd69232d560d2216d35f33f21b2dad8",
+  "dependencies": [
+   "audit11/Steps11"
+  ],
+  "queries": [
+   [
+    "GN53.Net.tail",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Net.upper",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Net.lower",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Signed11": {
+  "file": "gn53/11/Signed11.lean",
+  "digest": "82b5630c1ea617de2a1bf14021ca44b0c21e11da77c87dde969994036f484e9d",
+  "dependencies": [
+   "audit10/Dynamic10"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.signed_step",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.rescale",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Dual11": {
+  "file": "gn53/11/Dual11.lean",
+  "digest": "3ff15ebbf2166eeffd912c301bff286bf8337f1834f32bb3de2e390f72b10b74",
+  "dependencies": [
+   "audit11/Est11",
+   "audit11/Signed11"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.dual",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Sharp11": {
+  "file": "gn53/11/Sharp11.lean",
+  "digest": "4f3a60f72fd767127dee39f1e933aa72a33f0b88994183c3bb1347d4ba8f57cb",
+  "dependencies": [
+   "audit11/Dual11"
+  ],
+  "queries": [
+   [
+    "GN53.Net.small_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.shallow_main",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.full_main",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Abel11": {
+  "file": "gn53/11/Abel11.lean",
+  "digest": "4172d01f5d21cd009d909d19d4c781f4c4c6e7b0e0e4d6aaccd2b67bde9f851e",
+  "dependencies": [
+   "audit11/Sharp11"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.Cut.sweep",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit9/Supply9": {
+  "file": "gn53/9/Supply9.lean",
+  "digest": "06e59fe26be095fd36457c9c5959cf1a485dbf7caaf72c7cf00d3d61231c2a4f",
+  "dependencies": [
+   "audit9/Gain9"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.supply",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit9/Ninth": {
+  "file": "gn53/9/Ninth.lean",
+  "digest": "41424c27f3c32c7c7c5b9a42a547fbbee84a2c0a4c3863709e3928cb25f9620b",
+  "dependencies": [
+   "audit9/Supply9",
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.long_supply",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.many_windows",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.pointwise_five",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit9/Shift9": {
+  "file": "gn53/9/Shift9.lean",
+  "digest": "2b9ff0f9220600ae93989e136d497afa37b2243b62b7753fc4ac4ab5962e9356",
+  "dependencies": [
+   "audit9/Ninth"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.choose_stock",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.popular",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit9/Joint9": {
+  "file": "gn53/9/Joint9.lean",
+  "digest": "c1f893f1a4331b277b7ce982f640a89540a7de521added905bd0b0f55198b2e0",
+  "dependencies": [
+   "audit9/Shift9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.blocked",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.forced_shifts",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Fans10": {
+  "file": "gn53/11/Fans10.lean",
+  "digest": "c7b5e348e22c19c6ed827dba7a1d7b73feaa051d687c74b04608633b9d28fe53",
+  "dependencies": [
+   "audit10/Triple10",
+   "audit9/Joint9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Three.many_stock",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Three.popular_for",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Labels11": {
+  "file": "gn53/11/Labels11.lean",
+  "digest": "2bbf4adb03eed2ef4be7dc213bde23c3b08ce0aba19517e4942b39400a695a39",
+  "dependencies": [
+   "audit11/Fans10"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Three.Labels.labelled",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Three.Labels.occupied",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Geometry11": {
+  "file": "gn53/11/Geometry11.lean",
+  "digest": "0b3867f0494f1642d4352aa9ca0c59f935c4b80f8eae01f41b7a66ddfb973a49",
+  "dependencies": [
+   "audit11/Labels11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Three.Labels.room",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Three.Labels.bundle",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Piles11": {
+  "file": "gn53/11/Piles11.lean",
+  "digest": "402973c3e60f47623b346ed9c36fe2f41d1d3369371d9b065e08c6b9b45fce1a",
+  "dependencies": [
+   "audit11/Geometry11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Three.Labels.bound_piles",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Three.Labels.many_keys",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Alternatives11": {
+  "file": "gn53/11/Alternatives11.lean",
+  "digest": "cec64e4c43d4e170cc239c7bb5565b7408713f5353abc391897c6992e9b128cf",
+  "dependencies": [
+   "audit11/Piles11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Three.Labels.zeros",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Three.Labels.alternatives",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditChen/Chen": {
+  "file": "gn53/Chen/Chen.lean",
+  "digest": "bc2ddadd71520ffaa1a720a17065204046c8d9e417e05eca701fe6061d327d74",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Chen.switch_case",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.chen_weight",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.supply",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.split_keep",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.pack",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.prime_case",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.overhead",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.if_failure",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.pointwise_two",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditChen/Parity": {
+  "file": "gn53/Chen/Parity.lean",
+  "digest": "d50584882d0870c8f78bb903888ca747e28390e1d37a5488cb8d709be287ee01",
+  "dependencies": [
+   "auditChen/Chen"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Chen.coarse",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.parity_identity",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.parity_obstruction",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.parity_suffices",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditChen/Switch": {
+  "file": "gn53/Chen/Switch.lean",
+  "digest": "01db08c2d3919d0972e32b8b1d56e182da6b310e9b7300fc2f31501205068625",
+  "dependencies": [
+   "auditChen/Parity"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Chen.mark_range",
+    "propext"
+   ],
+   [
+    "GN53.Packets.Chen.endpoint",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.switched_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.middle_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.build_budget",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Slice11": {
+  "file": "gn53/11/Slice11.lean",
+  "digest": "7390e2a8dea8b720d9dd13225430dd01ec038bfad044f7e609f5486cf93b5a61",
+  "dependencies": [
+   "auditChen/Switch"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.classify",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.two_weights",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Switch11": {
+  "file": "gn53/11/Switch11.lean",
+  "digest": "0405a51c76fc5639af690d1203ca28ced32b09c22baed328087e0bf8091f60c9",
+  "dependencies": [
+   "audit11/Slice11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.range_mark",
+    "propext"
+   ],
+   [
+    "GN53.Packets.Slice.shifted_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.total_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.counts",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Budget11": {
+  "file": "gn53/11/Budget11.lean",
+  "digest": "934c30e66050736f7215e72bf19446ffab93bfc16ab2adee8e451ba7509349b6",
+  "dependencies": [
+   "audit11/Switch11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.budget",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.two_or_prime",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Price11": {
+  "file": "gn53/11/Price11.lean",
+  "digest": "d4d1d7f5e0cf2818cb0da71d8b36ee1eff6c904828e11e273b34a6fbfef00f38",
+  "dependencies": [
+   "audit11/Abel11"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.Cut.weighted",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.Cut.bill",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Fold11": {
+  "file": "gn53/11/Fold11.lean",
+  "digest": "1f0732f36b41954666d11f908a9216337629fe67b0bbadd034932f4e7e0b98fc",
+  "dependencies": [
+   "audit11/Price11"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.Cut.full",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.Cut.switched",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.Cut.middle_cost",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Cover11": {
+  "file": "gn53/11/Cover11.lean",
+  "digest": "0ca274bea56ab4515798d646fc323dc1a9b6b6205cea0fcc27473147ea27e044",
+  "dependencies": [
+   "audit11/Fold11",
+   "audit11/Budget11",
+   "audit11/Alternatives11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.retain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.no_triples",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Size11": {
+  "file": "gn53/11/Size11.lean",
+  "digest": "2b826bd7bd378c7649b161ddb4dc09acc5863a97cd8a655f74253f077bba8680",
+  "dependencies": [
+   "audit11/Cover11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.low_window",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.z_bounds",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.logs",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Front11": {
+  "file": "gn53/11/Front11.lean",
+  "digest": "bde656841751d6762a67f52fd6ae64bf0c612278f3114e1546da33d792697c1e",
+  "dependencies": [
+   "audit11/Cover11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.repeat_card",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.initial",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Hits11": {
+  "file": "gn53/11/Hits11.lean",
+  "digest": "550fa75de922ac97175639cb4a8fe00f73da8eb33157b7c5122cf8087b88f931",
+  "dependencies": [
+   "audit11/Front11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.miss",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.total_bound",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/OrigBV11": {
+  "file": "gn53/11/OrigBV11.lean",
+  "digest": "15b795a03eb3809f91da2b952de46a47e729f5523811dd9042e9dfe675d7de03",
+  "dependencies": [
+   "audit11/Sharp11"
+  ],
+  "queries": [
+   [
+    "Barycenter.BV.Dynamic.Front.relative",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Barycenter.BV.Dynamic.Front.pair_error",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Convert11": {
+  "file": "gn53/11/Convert11.lean",
+  "digest": "06b317d45c2b40f5941417448972fa5eca19cec463692432792a1f4720e1bb14",
+  "dependencies": [
+   "audit11/Size11",
+   "audit11/Hits11",
+   "audit11/OrigBV11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.factors",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.local_rate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Range11": {
+  "file": "gn53/11/Range11.lean",
+  "digest": "21131b571363999c52d01f963ec14d935fb1a60f210767d0b97bc8b883171f18",
+  "dependencies": [
+   "audit11/Convert11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.large",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.original_range",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.bounds",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit11/Stage11": {
+  "file": "gn53/11/Stage11.lean",
+  "digest": "d4a2e6e916f7c310685c3e6a9bdd1dfde913ff19ecd4effea52a19439f9e25e4",
+  "dependencies": [
+   "audit11/Range11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.original_error",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.large_mark",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Arc12": {
+  "file": "gn53/12/Arc12.lean",
+  "digest": "c384e4cba08113ad51cd22c1306166c3b6bb56aeeab64458ad7862381b7fa7a1",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.small",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.vanish",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.isolate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Advance12": {
+  "file": "gn53/12/Advance12.lean",
+  "digest": "db753024b27a387e4fe4f6329ac09f98abd4e7ac6ae5b3670d50b545bf870711",
+  "dependencies": [
+   "audit12/Arc12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.advance",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit8/Base8": {
+  "file": "../knapsack/Base8.lean",
+  "digest": "d1f1e85d62ea7a1b152dde49735509c70f062b16bb8955ba9b09555ec087e94d",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [],
+  "pure": []
+ },
+ "auditTwin/Admissible": {
+  "file": "gn53/Twin/Admissible.lean",
+  "digest": "a4aa7d4d617b4c8bc3e95d4d5fe0e3def102ca173907a2cec391273655514445",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.admiss_card",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.admiss_eq",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Wheel": {
+  "file": "gn53/Optimal/Wheel.lean",
+  "digest": "10d606de11315471c59fcf42f9a711c1b76d24ef1941b9f42426e44aa41df6d6",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.harmonic_units",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.sparse_units",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/Singular": {
+  "file": "gn53/Twin/Singular.lean",
+  "digest": "f187b28ea19d4bdab032cfc8ad4c4f44093583343f653e057854737bcd95f70e",
+  "dependencies": [
+   "auditTwin/Admissible",
+   "auditOptimal/Wheel"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.collision_count",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/DivisorFloor": {
+  "file": "gn53/12/DivisorFloor.lean",
+  "digest": "98b21162edae0fee6ee8543b0e6b7b2e02121ec5d158ed27356d366541385073",
+  "dependencies": [
+   "audit8/Base8",
+   "auditTwin/Singular"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.divisor_floor",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit8/Narrow8": {
+  "file": "../knapsack/Narrow8.lean",
+  "digest": "7ead77dbe1eb1265bd0fce2e4640f855a8f3f0615bd926e4ffd588b4ca4fabc6",
+  "dependencies": [
+   "audit8/Base8"
+  ],
+  "queries": [
+   [
+    "Conjectures.Goldbach.EstermannAlmostAllPolylog_aux.BulkCircle.eventually_major",
+    "propext,\n Classical.choice,\n Quot.sound"
+   ],
+   [
+    "Conjectures.Goldbach.EstermannAlmostAllPolylog_aux.BulkCircle.band_bound",
+    "propext,\n Classical.choice,\n Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/DivisorMajor": {
+  "file": "gn53/12/DivisorMajor.lean",
+  "digest": "8dea03afe987907399891f7c0bae58525bd98ced8b99a9b232b25304bdc443e8",
+  "dependencies": [
+   "audit12/DivisorFloor",
+   "audit8/Narrow8"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.divisor_major",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/DivisorBand": {
+  "file": "gn53/12/DivisorBand.lean",
+  "digest": "be6ee382cd9206d499d5f70d310c42449cfaa8ad98d33e33d33a276666851047",
+  "dependencies": [
+   "audit12/DivisorMajor"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.divisor_band",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots1/Packing": {
+  "file": "gn53/Slots1/Packing.lean",
+  "digest": "0c100afd7adf2099dace968c98a62e46eda37b8feaf678a3aaab9e9f7d7f1612",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.packing",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.universal_packing",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots1/Depth": {
+  "file": "gn53/Slots1/Depth.lean",
+  "digest": "fde8165981e4cf874a14522ef209ed81cd38e91dc3db5018ef06be3a22e314ec",
+  "dependencies": [
+   "auditSlots1/Packing"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.depth_bounds",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.logarithmic_loss",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots1/Window": {
+  "file": "gn53/Slots1/Window.lean",
+  "digest": "16cf5b49ff8bb880f0904c0d2a57c8239f70d96d450ea2d89487153a6fc3fde3",
+  "dependencies": [
+   "auditSlots1/Depth"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.fixed_window",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots2/Branching": {
+  "file": "gn53/Slots2/Branching.lean",
+  "digest": "8950dd8a2d175ba724653d12f3eb9aed3865e0cf142928371b8f820813f1099a",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.branching",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots2/Anchor": {
+  "file": "gn53/Slots2/Anchor.lean",
+  "digest": "da434cb65c4b499e5a4e87d3f0891807e869b2a7c5006b44f441687d5d8fd136",
+  "dependencies": [
+   "auditSlots2/Branching"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.anchor",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots2/Ray": {
+  "file": "gn53/Slots2/Ray.lean",
+  "digest": "86b4fd4a5f4a7608629263584e4a9942ab0bd692b20a2aaf740d4edd33a2f9de",
+  "dependencies": [
+   "auditSlots2/Anchor"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.cluster",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots2/Strong": {
+  "file": "gn53/Slots2/Strong.lean",
+  "digest": "9f44f79e6da7afcf1205b51ec00b2779d4d6e6e012a329184e53b91b61f40cb9",
+  "dependencies": [
+   "auditSlots1/Window",
+   "auditSlots2/Ray"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.slots_bounds",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.loss_four",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.strong_selects",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/Longer": {
+  "file": "gn53/Twin/Longer.lean",
+  "digest": "a0f50e546f0fdded2918a0448b3b288575645d66933037a4e4138bc416523b03",
+  "dependencies": [
+   "auditTwin/Singular",
+   "auditSlots2/Strong"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.longer_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.credit_bounds",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Gain": {
+  "file": "gn53/12/Gain.lean",
+  "digest": "544ee4f321c9965b53a59bc691b43599d5e7e78f55e8d9023cdd1b7fb7f86028",
+  "dependencies": [
+   "auditTwin/Longer"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.gains",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Step12": {
+  "file": "gn53/12/Step12.lean",
+  "digest": "bd24b379bdc3201a06899d01447a3cf374a7c68a8d78d0f2f5ce1d3e728fdb2e",
+  "dependencies": [
+   "audit12/Arc12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.dichotomy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.rare",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Popular12": {
+  "file": "gn53/12/Popular12.lean",
+  "digest": "a13173b0382e1eac101e2da0c3abaea61b94baf59fb712804d8922e4ac9c9cac",
+  "dependencies": [
+   "audit12/Advance12",
+   "audit12/Step12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.popular",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Safe12": {
+  "file": "gn53/12/Safe12.lean",
+  "digest": "2ba10cd294706aa24835a6c160b9455251e52e56c03377a6fa76de9ef0a03bf9",
+  "dependencies": [
+   "audit12/Arc12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.safe",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Select12": {
+  "file": "gn53/12/Select12.lean",
+  "digest": "123647923284623ffbe3dbf67e94ca9c44531b4f3645c3339179fdeb356c4a13",
+  "dependencies": [
+   "audit12/Safe12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.select",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Global12": {
+  "file": "gn53/12/Global12.lean",
+  "digest": "7a8a7fb841286eb723cc97cd5704fc147ab801562e17623e7bfedf30af4e2a86",
+  "dependencies": [
+   "audit12/Popular12",
+   "audit12/Select12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.aggregate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.all_windows",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Bilinear": {
+  "file": "gn53/Join11/Bilinear.lean",
+  "digest": "152524a9e66ae25bba779a4dd9a2f8fa0a3fc201556129afd22ef773472da7ef",
+  "dependencies": [
+   "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear",
+   "AnalyticNumberTheory.ExponentialSums.VaughanIdentity",
+   "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradov"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.sum_largeConductor_masked_le",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Induced": {
+  "file": "gn53/Join11/Induced.lean",
+  "digest": "177808fa95358032959a67f82f88928cf120c98d8b38249d1dbde609c4cda40a",
+  "dependencies": [
+   "auditJoin11/Bilinear"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.mask_box",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.induce",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.aggregate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Small": {
+  "file": "gn53/Join11/Small.lean",
+  "digest": "61eb93343dfc8811a732951beb8be1ff00702f42caf7d6953122d9c82c125fb8",
+  "dependencies": [
+   "auditJoin11/Induced"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.row_id",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.masked_SW",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.small_box",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Convolution": {
+  "file": "gn53/Join11/Convolution.lean",
+  "digest": "fc2fe15a4508ef156d86dda7b2518b21a37416e1352596d23d6338158b3b1a04",
+  "dependencies": [
+   "auditJoin11/Small"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.nonprincipal",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/WindowBV": {
+  "file": "gn53/Join11/WindowBV.lean",
+  "digest": "c785928508e58551c8f83c10b2078a061565bdca465006ba22495a09a446cbcb",
+  "dependencies": [
+   "auditJoin11/Convolution"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.ortho",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.residual_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.window_bv",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Aggregate": {
+  "file": "gn53/Join11/Aggregate.lean",
+  "digest": "2057e45d2f7e6671bcba87958e10c5e52bec98c164927b9706e368d8046085e0",
+  "dependencies": [
+   "auditJoin11/WindowBV",
+   "auditChen/Switch"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.widen",
+    "propext"
+   ],
+   [
+    "GN53.ChenMean.mark_miss",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.principal",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.principal_sum",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Link": {
+  "file": "gn53/Join11/Link.lean",
+  "digest": "2bfae73e44a925eb6be61f2a80f80dce15957861bfec19c8e0942cf91622bf0c",
+  "dependencies": [
+   "auditJoin11/Aggregate"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.weighted_window",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.chen_ap",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Simplify": {
+  "file": "gn53/Join11/Simplify.lean",
+  "digest": "d3c3c4854effe11f28869a8deea402de7609baa0660e7ce4855f2b81cfcb17bf",
+  "dependencies": [
+   "auditJoin11/Link"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.volume_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.norm_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.charge_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.simplify",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Power": {
+  "file": "gn53/Join11/Power.lean",
+  "digest": "d6c4b15c875f7c1a28054a5bf4ed2f4778d511d2dc253b2e61b4bdbc4e1a2df9",
+  "dependencies": [
+   "auditJoin11/Simplify"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.polylog",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.chen_bv",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Transfer": {
+  "file": "gn53/Join11/Transfer.lean",
+  "digest": "3def5fe4cef1931e765aa3a73e3f62a211eb5327cdc1996e0fd5a03c340e94bc",
+  "dependencies": [
+   "auditJoin11/Power"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.scale",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.support",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.gn53_bv",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Uniform": {
+  "file": "gn53/Join11/Uniform.lean",
+  "digest": "fc645ed692716a7f2c85bbd0d8617a87abb9cd5bb777faac9faf3555fbda26c6",
+  "dependencies": [
+   "auditJoin11/Transfer"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.chen_uniform",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.gn53_uniform",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Decode": {
+  "file": "gn53/Join11/Decode.lean",
+  "digest": "52344f9358853f380274707b54feaa9ae07b62e2ef9f2ab08f75d48bf823a02d",
+  "dependencies": [
+   "auditJoin11/Uniform",
+   "audit9/Base9"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.grain_bounds",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.fold_ap",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.mass_eq",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Ready": {
+  "file": "gn53/Join11/Ready.lean",
+  "digest": "6d3a2794fb2cc628152747e27fe70a9725d4e804965760afdaebd1cfda42b9e7",
+  "dependencies": [
+   "auditJoin11/Decode"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.decode",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.residue",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.eligible",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.dev_cap",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Weight": {
+  "file": "gn53/Join11/Weight.lean",
+  "digest": "44e61de4a721085936db9a39a6c82a9bf82f1bb4908cb6ce6cd6c33355c33157",
+  "dependencies": [
+   "auditJoin11/Ready"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.upper_rows",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.peak_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.weighted_bv",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Rows": {
+  "file": "gn53/Join11/Rows.lean",
+  "digest": "eb96a41aa8e97b14821d726dd4d32cd7650005ee95ac2fdefae842ec15839403",
+  "dependencies": [
+   "auditJoin11/Weight",
+   "audit11/Switch11",
+   "audit10/TripleSupply"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.bounded",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.input",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.good",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Basket": {
+  "file": "gn53/Join11/Basket.lean",
+  "digest": "c89d77524b6ffdbefe918d2257f2319da3c6ce4363170348f971e1bbb4b6d63e",
+  "dependencies": [
+   "auditJoin11/Rows"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.keep_tag",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.tag_value",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.side_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.total_pack",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.second",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Connect": {
+  "file": "gn53/Join11/Connect.lean",
+  "digest": "e12440658d4da5ab88c53766e290d12025ce66bb1d433553c39e69257594122f",
+  "dependencies": [
+   "auditJoin11/Basket",
+   "audit11/OrigBV11",
+   "audit11/Size11"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.assembled",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.admissible",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.relative",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.switched_inputs",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Mass": {
+  "file": "gn53/Join11/Mass.lean",
+  "digest": "89325e3a5bbe11d82e70130f44b70c7c53ca316470d0267572dab586c8c1d08c",
+  "dependencies": [
+   "auditJoin11/Connect"
+  ],
+  "queries": [
+   [
+    "GN53.ChenMean.mass_formula",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.short_psi",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenMean.mass_upper",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Grid": {
+  "file": "gn53/Join11/Grid.lean",
+  "digest": "e8ac9b5d275f36fde53f81f30146e0636cbb87161e44cc16d04511240d6e77ec",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.ChenGrid.hc_all",
+    "propext, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.rc_all",
+    "propext, Quot.sound"
+   ]
+  ],
+  "pure": [
+   "GN53.ChenGrid.end_point"
+  ]
+ },
+ "auditJoin11/GridSum": {
+  "file": "gn53/Join11/GridSum.lean",
+  "digest": "4e650fa4ce617669f0ad191b75aa4f5a84645eccb4786776fd3fd30254298db7",
+  "dependencies": [
+   "auditJoin11/Grid"
+  ],
+  "queries": [
+   [
+    "GN53.ChenGrid.row",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.grid_upper",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Density": {
+  "file": "gn53/Join11/Density.lean",
+  "digest": "97e2f830a516d9203164a5c598caa0ff05307e19cbc53fafef135b7928bf953f",
+  "dependencies": [
+   "audit9/Base9"
+  ],
+  "queries": [
+   [
+    "GN53.ChenGrid.bands",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.density",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Bins": {
+  "file": "gn53/Optimal/Bins.lean",
+  "digest": "c002e17094353ac4e41982fb010b668b265e5104ec2e57d515ff6fa87b287359",
+  "dependencies": [
+   "auditJoin11/Mass",
+   "auditJoin11/GridSum",
+   "auditJoin11/Density"
+  ],
+  "queries": [
+   [
+    "GN53.ChenGrid.coords",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.floor_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.point",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Mesh": {
+  "file": "gn53/Optimal/Mesh.lean",
+  "digest": "966cb4a667e95461888386288aeaba74a37a9bc56856663fa2058e8afe5f405d",
+  "dependencies": [
+   "auditOptimal/Bins"
+  ],
+  "queries": [
+   [
+    "GN53.ChenGrid.aggregate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.raw_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.total_bound",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Theta11": {
+  "file": "gn53/Join11/Theta11.lean",
+  "digest": "409c1a244c60ed480e4218a1ae4b1eb0030c015e642d912cc74b673c5ff12c63",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.ThetaNet.lower",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Join11": {
+  "file": "gn53/Join11/Join11.lean",
+  "digest": "bb664d893c964ab363120b3bf88018e498f5abcda5b123c62a0a20e621431532",
+  "dependencies": [
+   "audit11/Stage11",
+   "auditJoin11/Connect"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.assembled_inputs",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.one_comparison",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Euler11": {
+  "file": "gn53/Join11/Euler11.lean",
+  "digest": "5ac1ed826dc05d16e25f68c124c13a795ba5c69676608bd7e71785afc45c58f6",
+  "dependencies": [
+   "auditJoin11/Theta11",
+   "auditJoin11/Join11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.omitted",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.sum_floor",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.log_ratio",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditJoin11/Product11": {
+  "file": "gn53/Join11/Product11.lean",
+  "digest": "7cc477732c8f5c72a72db92184777d278604a85a08095431494e860aaad12707",
+  "dependencies": [
+   "auditJoin11/Euler11",
+   "auditJoin11/Mass"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Slice.Front.weight_ratio",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.comparison",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Slice.Front.last_sum",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Apply": {
+  "file": "gn53/Optimal/Apply.lean",
+  "digest": "e3a71f74670d0446a013cecd808bcf06159d90eb975f37fc2825fbccc3115711",
+  "dependencies": [
+   "auditOptimal/Mesh",
+   "auditJoin11/Product11"
+  ],
+  "queries": [
+   [
+    "GN53.ChenGrid.comparison_complete",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.fixed_window",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.large_room",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.obstruction",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/Rough": {
+  "file": "gn53/Twin/Rough.lean",
+  "digest": "152b684d197b96e494fbef7e695236b0c0da72453e7fb8255ba03befb7702f5f",
+  "dependencies": [
+   "auditOptimal/Apply"
+  ],
+  "queries": [
+   [
+    "GN53.ChenProbe.count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.big",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.row",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/Hinge": {
+  "file": "gn53/Twin/Hinge.lean",
+  "digest": "07265e9d737c7ea9ae7e91c4144241092015231fdb425ecf5df05b315b38db79",
+  "dependencies": [
+   "auditTwin/Rough"
+  ],
+  "queries": [
+   [
+    "GN53.ChenProbe.pair_mem",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.count_bound",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/Excess": {
+  "file": "gn53/Twin/Excess.lean",
+  "digest": "617162775855a82b520f38de02a1e4c61d28050979244a67283eabd592b5169c",
+  "dependencies": [
+   "auditTwin/Hinge"
+  ],
+  "queries": [
+   [
+    "GN53.ChenProbe.allowance",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.strict",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.excess",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.upper_implies_target",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Probe": {
+  "file": "gn53/12/Probe.lean",
+  "digest": "d1535184e4b230937c193ebb4a7f0deb014d22fd6f41f498dbb25e82c1de7e11",
+  "dependencies": [
+   "auditTwin/Excess"
+  ],
+  "queries": [
+   [
+    "GN53.ChenProbe.tails_pressure",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.no_prime",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.partition",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.sum_id",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.levels",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.pressure",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Units": {
+  "file": "gn53/Optimal/Units.lean",
+  "digest": "d6e0da19d887eaf3295fa7e27de9fb33551ef4934b91c76d1cbba3ae3502a28d",
+  "dependencies": [
+   "auditSlots2/Strong"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.units_select",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Retained": {
+  "file": "gn53/Optimal/Retained.lean",
+  "digest": "e4b32b2cf88e686516434a1e7aa434c3b15e18ee71c3ab2cdc8934b9fcda6ae3",
+  "dependencies": [
+   "auditOptimal/Units",
+   "auditChen/Chen"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.retained_of_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.retained_base",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/PairSelect": {
+  "file": "gn53/Twin/PairSelect.lean",
+  "digest": "19c0094263d831364e5c385923b0577563f6080655f08854c58fb966cdef5725",
+  "dependencies": [
+   "auditTwin/Admissible",
+   "auditOptimal/Retained"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.pair_select",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.retained_pair",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots1/Almost": {
+  "file": "gn53/Slots1/Almost.lean",
+  "digest": "9f6ff4652017fd93fc05f93784bd184dac864970ac50d6d21ec1363bf5faf8b3",
+  "dependencies": [
+   "auditSlots1/Window",
+   "audit8/Narrow8"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.narrow_double",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/TwinDouble": {
+  "file": "gn53/Twin/TwinDouble.lean",
+  "digest": "670af7a56daa1ce5d229b94c570bf691493c2e3f6ef604518f688b5df5c60b7e",
+  "dependencies": [
+   "auditTwin/Longer",
+   "auditTwin/PairSelect",
+   "auditSlots1/Almost"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.bounded_overlap",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.overlap_two",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.twin_double",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/RichDouble": {
+  "file": "gn53/12/RichDouble.lean",
+  "digest": "abe82ebd53ee10f00e22887fbade75f56ec943ac5adafa5f7a9aef372e428419",
+  "dependencies": [
+   "audit12/DivisorBand",
+   "auditTwin/TwinDouble"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.rich_cost",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.rich_double",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit12/Scale12": {
+  "file": "gn53/12/Scale12.lean",
+  "digest": "60cfb0db862126ce26b32e053af07855e07448a87199da581e00f9768c035971",
+  "dependencies": [
+   "audit12/Global12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.thin",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.compressed",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.scarcity",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.global_scarcity",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit8/Cross8": {
+  "file": "../knapsack/Cross8.lean",
+  "digest": "3b3043a3d65f01a1ea9a062cd5b2bfdafac1f7650bfd77fdb05e5bc88333ce00",
+  "dependencies": [
+   "audit8/Base8"
+  ],
+  "queries": [
+   [
+    "Conjectures.Goldbach.EstermannAlmostAllPolylog_aux.BulkCircle.eventually_major",
+    "propext,\n Classical.choice,\n Quot.sound"
+   ],
+   [
+    "Conjectures.Goldbach.EstermannAlmostAllPolylog_aux.BulkCircle.band_bound",
+    "propext,\n Classical.choice,\n Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit8/Eighth": {
+  "file": "../knapsack/Eighth.lean",
+  "digest": "25534b49f96c53658cc07f909f297d895a21abbb6a1fdcd8e4f8667867f22945",
+  "dependencies": [
+   "audit8/Cross8"
+  ],
+  "queries": [
+   [
+    "GN53.tree",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.select_safe",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.thin",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.bad_subset",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.sparse_polylog",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.exceptions",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit8/Short8": {
+  "file": "../knapsack/Short8.lean",
+  "digest": "fc74cb433a5ad6c756a5f56a3001f4e70ddca1fc802e64a1f2e2e2f33d5da939",
+  "dependencies": [
+   "audit8/Narrow8"
+  ],
+  "queries": [
+   [
+    "GN53.Radial.choose",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.first_level",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.from_local",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.append",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.trim",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.plain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.seven_chunk",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.exact_gain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.at_zero",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.at_pivot",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.local_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.rich_chunk",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.mixed",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.one_band",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.cheaper",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.upper_supply",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.fixed_patch",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.vertical",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.low_subset",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.deficient_polylog",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.separated",
+    "propext, Quot.sound"
+   ],
+   [
+    "GN53.Packets.short_windows",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit8/Transfer8": {
+  "file": "../knapsack/Transfer8.lean",
+  "digest": "40390d99e8085c6a977209af1950b89df4ed975c2371c182943cf9f1dcb505f6",
+  "dependencies": [
+   "audit8/Short8"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.escape",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.every_residue",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.pointwise_trial",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "audit8/Force8": {
+  "file": "gn53/8/Force8.lean",
+  "digest": "b0342dc0fb67f9ded0fbe3ed3020103fbbc0ed7ae6ec8b66208775e62654a58e",
+  "dependencies": [
+   "audit8/Transfer8"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.forced_window",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.forced_packets",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/AffineHits": {
+  "file": "gn53/Prune/AffineHits.lean",
+  "digest": "06192664b929b944564b99197ecfa2767aab293970ab125cec1990016e4b634c",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.General.simultaneous",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/GapProof": {
+  "file": "gn53/Family/GapProof.lean",
+  "digest": "dde5dbb76e75983167a6baf5e611d3c6159213a16023cabd296bfa24b1b24e67",
+  "dependencies": [
+   "auditPrune/AffineHits"
+  ],
+  "queries": [
+   [
+    "GN53.General.gap",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Targets": {
+  "file": "gn53/Family/Targets.lean",
+  "digest": "7c099354fc0212c29d1b7f4e7c057a28ec17108a6a5488a52ee57590add73d8d",
+  "dependencies": [
+   "auditFamily/GapProof"
+  ],
+  "queries": [
+   [
+    "GN53.General.target_info",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.total",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditGen/Pools": {
+  "file": "gn53/Gen/Pools.lean",
+  "digest": "5176f6171e0c28ddb63cd089bdafdc3be77f51c3fde0bc8a9998271d4bc603d7",
+  "dependencies": [
+   "auditFamily/Targets"
+  ],
+  "queries": [
+   [
+    "GN53.General.anchor",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditGen/Universal": {
+  "file": "gn53/Gen/Universal.lean",
+  "digest": "263ce8187d7f1dfaedab63479afec8791214c236fd186c970a51bfdc0aedb25b",
+  "dependencies": [
+   "auditGen/Pools"
+  ],
+  "queries": [
+   [
+    "GN53.General.pooled",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditGen/Independent": {
+  "file": "gn53/Gen/Independent.lean",
+  "digest": "4f4728ec09ebc91d6253c6e55b08bce0e28047bf4792d533ac7442908af146ba",
+  "dependencies": [
+   "auditGen/Universal"
+  ],
+  "queries": [
+   [
+    "GN53.General.robust",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.digits",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSweep/Resolve": {
+  "file": "gn53/Sweep/Resolve.lean",
+  "digest": "3598014217f9791644300adb39ce6bebf6a4c5673c11c8f539b11dea7e783041",
+  "dependencies": [
+   "auditGen/Independent"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.resolve",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSweep/SparseMoment": {
+  "file": "gn53/Sweep/SparseMoment.lean",
+  "digest": "ae1e9bafa60cb9623782558b529503c79766a9a96dc70558ba3b48f3f4c3584f",
+  "dependencies": [
+   "auditPrune/AffineHits"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.loss_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.many",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSweep/HitEdges": {
+  "file": "gn53/Sweep/HitEdges.lean",
+  "digest": "8c4964ef0914bc0a48ef6cea46e68f557a8d939e57ae37bb70d232392d5ef5fc",
+  "dependencies": [
+   "auditSweep/Resolve",
+   "auditSweep/SparseMoment"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.risk_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.density_le",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSparse/SparseSelect": {
+  "file": "gn53/Sparse/SparseSelect.lean",
+  "digest": "bb5946a80ea2141f2a5fbaf658ef75e00dd2402fe4a1ce8e0da2856d7836ace1",
+  "dependencies": [
+   "auditSweep/HitEdges"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.sparse_select",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSparse/SparseGap": {
+  "file": "gn53/Sparse/SparseGap.lean",
+  "digest": "bd77a1b2b61e3ff55679e4ce61609ec7b7cbb77d5cb4edf57bcc4c35014061a7",
+  "dependencies": [
+   "auditSparse/SparseSelect"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.sparse_at",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.sparse",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSparse/SparseDegree": {
+  "file": "gn53/Sparse/SparseDegree.lean",
+  "digest": "2a791ea02c1682966fab794fee8a099bc684e3cf913d31c1f015dbf7d3a72002",
+  "dependencies": [
+   "auditSparse/SparseGap"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.degree_energy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.sparse_degree",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditAvg/Crowds": {
+  "file": "gn53/Avg/Crowds.lean",
+  "digest": "c7cd01e16afbdee5cd7031c344dc5f0fb2a93e4bf95575bc59e15e8bce18df00",
+  "dependencies": [
+   "auditSparse/SparseDegree"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Avg.reciprocals",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Avg.radius",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditAvg/HighEnergy": {
+  "file": "gn53/Avg/HighEnergy.lean",
+  "digest": "ad72518a2b43210c11ce29f434436755267a5c8c110453348ef5e0cf6a5510a8",
+  "dependencies": [
+   "auditSlots2/Strong"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.collision_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.High.rich_of_energy",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Mangoldt12": {
+  "file": "gn53/Family/Mangoldt12.lean",
+  "digest": "9c935b639bbc4a56509cc36f73337a6de96879650d6eef1bcd4b0e8de5d7b700",
+  "dependencies": [
+   "audit12/Scale12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.higher",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.point",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.bridge_sum",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/End12": {
+  "file": "gn53/Family/End12.lean",
+  "digest": "fbaf4c6e2e42ca11f2a25cbd8fb4e220dcc3b39f0b0550d78c4539c9ff2ab2cd",
+  "dependencies": [
+   "auditFamily/Mangoldt12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.deficit",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.reduction",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditAvg/Loss13": {
+  "file": "gn53/Avg/Loss13.lean",
+  "digest": "8e849f1beafe6e37939b70ccd28b64a09ca712e787a4ca178c85e91208b95e68",
+  "dependencies": [
+   "auditFamily/End12",
+   "auditOptimal/Apply"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.bill_small",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.tiny",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditAvg/ShortTargets": {
+  "file": "gn53/Avg/ShortTargets.lean",
+  "digest": "9b470f028213e8bb0048228d0761541ce339b76cb1058d578e38a2d0c0d4eedf",
+  "dependencies": [
+   "auditSparse/SparseDegree"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Avg.target_info",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Avg.total",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditAvg/MeanCost": {
+  "file": "gn53/Avg/MeanCost.lean",
+  "digest": "a02885a4b1b4e282a73b6d882a4c7a5cccab79d9cf1f3d0c99d334cd465f5b38",
+  "dependencies": [
+   "auditAvg/ShortTargets",
+   "auditAvg/Crowds"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Avg.pick",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditChen/Bands": {
+  "file": "gn53/Chen/Bands.lean",
+  "digest": "4a7a2273b8ab219d76b5a53364496b3bceedaca8cc0ce78a11a1f2d782b52116",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Chen.sliding",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.all_scale",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.all_blocks",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditChen/End": {
+  "file": "gn53/Chen/End.lean",
+  "digest": "3dc33778e7d16a51088f3fec540ac183cfdbf52ae7a3beb595163030b6011164",
+  "dependencies": [
+   "auditChen/Switch"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Chen.room",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.small_saving",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Chen.reduction",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditChen/Moments": {
+  "file": "gn53/Chen/Moments.lean",
+  "digest": "856240b25ffe21bac0201c12b2ae8e7a494894e8801a7aa1c6bb5ae72a56a0ea",
+  "dependencies": [
+   "auditChen/Bands"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Moments.variance_ceiling",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Moments.classify",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Moments.exact_duals",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Moments.sufficient",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSweep/Envelope13": {
+  "file": "gn53/Sweep/Envelope13.lean",
+  "digest": "67245177a3487561963ba0750bf1f66f097a1a642c202abb042ac54c4af6154f",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.margin",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.fee",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.budget",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSweep/Divisors13": {
+  "file": "gn53/Sweep/Divisors13.lean",
+  "digest": "93d51a1426e9ada90d52236d7d3a4d162e8fab183cde437d7a776b3b2edf27fe",
+  "dependencies": [
+   "auditJoin11/Density"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.sum_log",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.split_term",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.charge",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSparse/Fiber13": {
+  "file": "gn53/Sparse/Fiber13.lean",
+  "digest": "436e4156c2c02944c1e8df1233abb06061131306aca0092f01120795f0729427",
+  "dependencies": [
+   "auditSweep/Envelope13",
+   "auditSweep/Divisors13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.one_row",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.early",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSparse/Harmonic13": {
+  "file": "gn53/Sparse/Harmonic13.lean",
+  "digest": "9dc6e516777aa3cc385163fa0bdbf0d5812ba290fb99c4747d173f1c49fe2cdf",
+  "dependencies": [
+   "auditSparse/Fiber13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.tally",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.cycle",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.upper",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.harmonic_budget",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditCurve/Curve14": {
+  "file": "gn53/Curve/Curve14.lean",
+  "digest": "f8d5e01960619a0f03fab8eba7ddd68ed64222dda5556a4eb1b89c335aef7cd8",
+  "dependencies": [
+   "auditSparse/Harmonic13"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.margin",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditCurve/Cof14": {
+  "file": "gn53/Curve/Cof14.lean",
+  "digest": "563f2888bc4e7903c84c1d9223980d0e6e9cebbef52d7e02310ef88a4a56ecfe",
+  "dependencies": [
+   "auditCurve/Curve14"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.one_row",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.early",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/Flip13": {
+  "file": "gn53/Rank/Flip13.lean",
+  "digest": "9a988c167727b32fe134422dc2ce18c8cf0ed3fad5f64c65efa2d0c4ed36c5d2",
+  "dependencies": [
+   "auditSweep/Divisors13",
+   "auditChen/Chen"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.reverse",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.forward",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/Count13": {
+  "file": "gn53/Rank/Count13.lean",
+  "digest": "4c3d16ff70cd3099e146bbd00bc7f26ea76a3fdaca1dd0108ff198c3e1350263",
+  "dependencies": [
+   "auditRank/Flip13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.identity",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.is_pair",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/Prime13": {
+  "file": "gn53/Rank/Prime13.lean",
+  "digest": "3be674ac23da8497ee1fef17f3ded8cd78b04d2d288d762f73ff37d3b6efa7e0",
+  "dependencies": [
+   "auditAvg/Loss13",
+   "auditRank/Count13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.interior",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.bound_prime",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.count_sift",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditLink/Pressure13": {
+  "file": "gn53/Link/Pressure13.lean",
+  "digest": "73ffeb635de00240d867def727914f9771839ff8ce7455942bebd0f2fd7e7d31",
+  "dependencies": [
+   "auditRank/Prime13",
+   "auditSparse/Harmonic13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.start",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.imbalance",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditCurve/Poly14": {
+  "file": "gn53/Curve/Poly14.lean",
+  "digest": "c4310984243333d7c73ae94134d6a320fb83eceb9c2acb287889569c212b2312",
+  "dependencies": [
+   "auditLink/Pressure13"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.quad",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.debit",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditCurve/Grid14": {
+  "file": "gn53/Curve/Grid14.lean",
+  "digest": "87b4868260c53856f007121f7ef41045dfb16368c4fd3b28b45cb005cb80ddc1",
+  "dependencies": [
+   "auditCurve/Poly14"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.in_grid",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.cost_term",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditCurve/Roots14": {
+  "file": "gn53/Curve/Roots14.lean",
+  "digest": "0f211c2491faeee916c72de70393165b74b232d05c38abc1cfa73663e89dffcc",
+  "dependencies": [
+   "auditCurve/Grid14"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.single_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.assign",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditCurve/Slim14": {
+  "file": "gn53/Curve/Slim14.lean",
+  "digest": "9973fc011854b15b686283d2129ed8f46829ef254ed84b6deef1abd806b387f4",
+  "dependencies": [
+   "auditCurve/Cof14"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.cycle",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.upper",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.harmonic_budget",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditCurve/Sum14": {
+  "file": "gn53/Curve/Sum14.lean",
+  "digest": "13b5d23995b471bf7510768255c396561866cfc99465b87c893c18ab9146d8f6",
+  "dependencies": [
+   "auditCurve/Grid14"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.cost_sum",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSharp/SharpGreedy": {
+  "file": "gn53/Sharp/SharpGreedy.lean",
+  "digest": "e8dff1f2a0c55fd897e5acfd702b8698b971ef97ef7f1d2dd034e3483b65fea5",
+  "dependencies": [
+   "auditSweep/Resolve"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Sharp.prune_greedy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Sharp.last_margin",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditEnds/LinearEnds": {
+  "file": "gn53/Ends/LinearEnds.lean",
+  "digest": "525e2804b7557a22825a5e494b460e11343c9c4cf134997711eb15b15aa3f4df",
+  "dependencies": [
+   "auditSharp/SharpGreedy"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Sharp.sharp_choice",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Sharp.degree_block",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Sharp.no_block_choice",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Sharp.mark_zero",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Separate11": {
+  "file": "gn53/Many/Separate11.lean",
+  "digest": "976577fda78426b3e9f823af49536fba5ae235cc846c4ace3113c5b9aaf50fdc",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.collisions",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.blocked",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/Prune": {
+  "file": "gn53/Prune/Prune.lean",
+  "digest": "dba3b374f5ac8afcbf5c80c29186b27082ed29855ce36ea288baa9c14787b9a8",
+  "dependencies": [
+   "auditMany/Separate11",
+   "auditTwin/PairSelect"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.prune",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/ReplaceOne": {
+  "file": "gn53/Prune/ReplaceOne.lean",
+  "digest": "0099a3e882c47bfd27f705a7236ef52c17329ea27be8d52276e4be6373b7b253",
+  "dependencies": [
+   "auditPrune/Prune"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.replace_one",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/Refresh": {
+  "file": "gn53/Prune/Refresh.lean",
+  "digest": "2d41952086f02729afb09357df081904782612d81d957db7325295255b3e055f",
+  "dependencies": [
+   "auditPrune/ReplaceOne"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.refresh",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Outside11": {
+  "file": "gn53/Many/Outside11.lean",
+  "digest": "94d71ec91febe14167e6328f11a5925cce6ef29fc1dc47951ce8cad6872d3afa",
+  "dependencies": [
+   "auditMany/Separate11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.outside",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.third",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Tree11": {
+  "file": "gn53/Many/Tree11.lean",
+  "digest": "60611e7a0deea289ce52a1d9df2c23896729d18f47bac8a1a472b4cab1c7d333",
+  "dependencies": [
+   "auditMany/Outside11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.choose_tree",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/CleanCluster": {
+  "file": "gn53/Prune/CleanCluster.lean",
+  "digest": "3f5d3b14aec54a709f5ad163a19c9281f03e7398712c1ac6e4f207c583f52b4b",
+  "dependencies": [
+   "auditPrune/Refresh",
+   "auditMany/Tree11"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.clean_cluster",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.wide_gap",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Mutual11": {
+  "file": "gn53/Many/Mutual11.lean",
+  "digest": "c1018594dfcd5968078c9b65b34ab8c404023233062d8cf8d60ffa2f4cdb2029",
+  "dependencies": [
+   "auditMany/Tree11",
+   "audit9/Joint9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.certify",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.mutual_gap",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Scale11": {
+  "file": "gn53/Many/Scale11.lean",
+  "digest": "9086bef4433ceb52b0d9d10efa0e2423246866c3744797c91c7ae9e6ef5404f9",
+  "dependencies": [
+   "auditMany/Tree11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.shift_limit",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.density",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.root_pick",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Row11": {
+  "file": "gn53/Many/Row11.lean",
+  "digest": "86e5028e16e8f8c1252d4841abe8870cef2c7ccef83fdc9fc8d1a8856b7ec2fc",
+  "dependencies": [
+   "auditMany/Mutual11",
+   "auditMany/Scale11",
+   "auditChen/Chen"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.keeps",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.dense_row",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/CancelWheel": {
+  "file": "gn53/Twin/CancelWheel.lean",
+  "digest": "59ac1e6463c2f188c0bf79578722861ff98687e54ed267caa2adf3209428e7ac",
+  "dependencies": [
+   "auditTwin/Singular",
+   "audit11/Convert11"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.cancel_wheel",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Bonus": {
+  "file": "gn53/Optimal/Bonus.lean",
+  "digest": "3fd7d99d39aeccc663d75e9937c60e5e3cd7e946291fc84cf859d2c692006597",
+  "dependencies": [
+   "auditOptimal/Units",
+   "auditOptimal/Wheel"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.bonus_unbounded",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.improved_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.improved_pool",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/FromCover": {
+  "file": "gn53/Optimal/FromCover.lean",
+  "digest": "15bea28bc846b5e5f8a2291f31c5b9b1e0f136325d91af1dd083c4763ade38c2",
+  "dependencies": [
+   "auditOptimal/Retained",
+   "audit11/Cover11"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.from_cover",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/BonusTwo": {
+  "file": "gn53/Optimal/BonusTwo.lean",
+  "digest": "e6d22000f2a800f9a0092eb4a0dcae2ac3ef72687db69e53f9e4833b6703e84f",
+  "dependencies": [
+   "auditOptimal/Bonus",
+   "auditOptimal/FromCover"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.retained_bonus",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.cover_bonus",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots3/Limit": {
+  "file": "gn53/Slots3/Limit.lean",
+  "digest": "6c0ac93e44176ae6e80baea1fb2b3d1062a192bfc9ea95259710741197634da6",
+  "dependencies": [
+   "auditSlots2/Strong"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.optimal_rate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots3/Capacity": {
+  "file": "gn53/Slots3/Capacity.lean",
+  "digest": "be1ea1ee945de01bc6c16e122ce3a8188f2a1fa0e915df2b0d84e6e31a326e8f",
+  "dependencies": [
+   "auditSlots3/Limit"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.is_max",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.capacity_rate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.slots_rate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots2/StrongDouble": {
+  "file": "gn53/Slots2/StrongDouble.lean",
+  "digest": "758dbe0db2bd47c8c1e7ddf57c2dd17196418017e1401a46511a492679e45e0e",
+  "dependencies": [
+   "auditSlots2/Strong",
+   "auditSlots1/Almost"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.strong_double",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots4/MaxDouble": {
+  "file": "gn53/Slots4/MaxDouble.lean",
+  "digest": "0be8e92fc5f37cf5a08200dead9c44c66a299c432adcbfe59c8361d6a8269efe",
+  "dependencies": [
+   "auditSlots3/Capacity",
+   "auditSlots2/StrongDouble"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.actual_double",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.rare_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.double_rate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots5/Comparison": {
+  "file": "gn53/Slots5/Comparison.lean",
+  "digest": "a10a95e6a1b5754781c4896561fadbc850fae704dbcae7d08a182a5ef4bbc5a4",
+  "dependencies": [
+   "auditSlots4/MaxDouble"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.excess_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.covers_original_size",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.row_target",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/RatioTwo": {
+  "file": "gn53/Optimal/RatioTwo.lean",
+  "digest": "d1db4722a049d2556878ad68a9b93bc80a21bd51a4990650fe2129d4d4de3f68",
+  "dependencies": [
+   "auditOptimal/BonusTwo",
+   "auditJoin11/Join11",
+   "auditSlots5/Comparison"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.ratio_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.ratio_two",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.two_rate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/RawTwo": {
+  "file": "gn53/Optimal/RawTwo.lean",
+  "digest": "6fe627cba7b3deab82b1d771d06ab63f149df44738e7967a26c38da3b4e2daab",
+  "dependencies": [
+   "auditJoin11/Product11",
+   "auditOptimal/RatioTwo"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.raw_two",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.raw_rate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/FailedRows": {
+  "file": "gn53/Optimal/FailedRows.lean",
+  "digest": "ed6dad39e6386ec47e4baabaa78208b00db7e0c02b9000ad0593d3fa02fb57bf",
+  "dependencies": [
+   "auditSlots5/Comparison",
+   "auditOptimal/Bonus",
+   "auditOptimal/Retained"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.failure_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.products_on_failure",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/OptimalTwo": {
+  "file": "gn53/Optimal/OptimalTwo.lean",
+  "digest": "ed9ed58feb317daa1a155f374328d97c829e677e0f4c4b60037e31e09b031ead",
+  "dependencies": [
+   "auditOptimal/RawTwo",
+   "auditOptimal/FailedRows",
+   "auditOptimal/Mesh"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.two_population",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.pointwise_optimal_two",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.optimal_two_rate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.failure_products",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/PairMass": {
+  "file": "gn53/Twin/PairMass.lean",
+  "digest": "79be5b8ea45af2176dbf4f494b74762465ed4a6d0beb8baacbd4299ff96d0966",
+  "dependencies": [
+   "auditTwin/CancelWheel",
+   "auditOptimal/OptimalTwo",
+   "auditTwin/PairSelect"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.balanced_mass",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/ReserveJoint": {
+  "file": "gn53/Prune/ReserveJoint.lean",
+  "digest": "bdf0c3dc558155fcbdb541a9a914fb65033088cc29c073d116d05e9f82ec099b",
+  "dependencies": [
+   "auditPrune/CleanCluster",
+   "auditMany/Row11",
+   "auditTwin/PairMass",
+   "auditTwin/Longer"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Joint.reserve",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Joint.budget",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Joint.pool",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/PickJoint": {
+  "file": "gn53/Family/PickJoint.lean",
+  "digest": "55fb8a2c24086c59153b2903a276e439b602c13a9b4552286a434306238aa75e",
+  "dependencies": [
+   "auditPrune/ReserveJoint"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Joint.cost",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Joint.pick",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Point11": {
+  "file": "gn53/Many/Point11.lean",
+  "digest": "ce98c4b984121610187dbb72b186579f0305d890d833c5f4f1143cdd2743db97",
+  "dependencies": [
+   "auditMany/Row11",
+   "auditOptimal/Apply"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.shape",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.first",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.pointwise_two",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.forced_semiprimes",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/GroupsJoint": {
+  "file": "gn53/Family/GroupsJoint.lean",
+  "digest": "f030d85b94f2865d0aa772f9aa6c93916eb287b356848f7dd904bc506076204d",
+  "dependencies": [
+   "auditFamily/PickJoint",
+   "auditMany/Point11"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Joint.batches",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Joint.robust",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/ConsequencesJoint": {
+  "file": "gn53/Family/ConsequencesJoint.lean",
+  "digest": "0bfe18893e3d77311e47ae34193aa6558f3644fd8ea9465c07ccfedc3a9a1d62",
+  "dependencies": [
+   "auditFamily/GroupsJoint"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Joint.extra",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Joint.count_rate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Joint.forced",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Weight12": {
+  "file": "gn53/Family/Weight12.lean",
+  "digest": "2f05c8de4b90a4461f36eaf6c8f0ac4013354829e859c0ff42a307294d36c77d",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.big_product",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.modest",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.weighted",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Energy12": {
+  "file": "gn53/Family/Energy12.lean",
+  "digest": "6295f5a62e6cd7b4dc81ce6495057d3706d966021e76f4c574dc91cafb3b7997",
+  "dependencies": [
+   "auditFamily/Weight12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.mass",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.energy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.ap_square",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Moment": {
+  "file": "gn53/Family/Moment.lean",
+  "digest": "9a82624224fb28316a47a22213dc8901dd155030d6125613e7bd988cc5feaa43",
+  "dependencies": [
+   "auditSlots1/Packing"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Variance.second_moment",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Variance.shift_squares",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Tagged": {
+  "file": "gn53/Family/Tagged.lean",
+  "digest": "f8197cfb7b3e5047b7653be909901f6c96946e5e71732e4c97b46ce75f7fecfc",
+  "dependencies": [
+   "auditFamily/Moment"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Variance.tagged",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Grid": {
+  "file": "gn53/Family/Grid.lean",
+  "digest": "a396ed2225a525bf84dfc61b1987d13f0e848a40d7b460315f05e40b084d54d9",
+  "dependencies": [
+   "auditFamily/Tagged"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Variance.rational_grid",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Variance.spread",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Impact12": {
+  "file": "gn53/Family/Impact12.lean",
+  "digest": "abb27efd11e1e24e4a2dc78d1bb5c78aa64a7a92494dc56f5193a36fd7ef8c6d",
+  "dependencies": [
+   "auditFamily/Energy12",
+   "audit12/Scale12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.simple",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.impact",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditFamily/Mask12": {
+  "file": "gn53/Family/Mask12.lean",
+  "digest": "9ab18ea35192aeb66638fae0022402172e76bec805b576faba56ba5d6961e43e",
+  "dependencies": [
+   "auditFamily/Impact12"
+  ],
+  "queries": [
+   [
+    "GN53.Arc.blocked",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.deviation",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Arc.masked_AP",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditForce/Bands13": {
+  "file": "gn53/Force/Bands13.lean",
+  "digest": "2139e5055ec77d2b424e419f35ba9fda0dcd1c977c9e7c322b793541ac22c55f",
+  "dependencies": [
+   "auditLink/Pressure13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.root_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.flip_semiprime",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.locate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditForce/Short13": {
+  "file": "gn53/Force/Short13.lean",
+  "digest": "6e882aca58b0e25a1b94d36cc4eabe4582811f95e0a966521b27a7b759eeb7e6",
+  "dependencies": [
+   "auditJoin11/Connect"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.short_psi",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditForce/Cap13": {
+  "file": "gn53/Force/Cap13.lean",
+  "digest": "80f92d01f3c9e83616f6b55d592ebfc167875a71f17244d768f8282d5ab2b336",
+  "dependencies": [
+   "auditForce/Short13",
+   "auditForce/Bands13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.dominate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.cap",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditForce/Spike13": {
+  "file": "gn53/Force/Spike13.lean",
+  "digest": "cb50bcdc7fea602e9c36634ade90c3e11f4c5f38adb593270a3a185140a7d486",
+  "dependencies": [
+   "auditForce/Cap13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.split_mass",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Sweep.spread",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditForce/Force13": {
+  "file": "gn53/Force/Force13.lean",
+  "digest": "535a650d21fbfeb670ac95b24bb3f376cfbd25192bb9e39768f83393341d3e7d",
+  "dependencies": [
+   "auditForce/Spike13"
+  ],
+  "queries": [
+   [
+    "GN53.Sweep.forced_band",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditGen/Concentration": {
+  "file": "gn53/Gen/Concentration.lean",
+  "digest": "9407fde389e43d889fdf857e82f532dc7e45b1b2a89dc31f803602feb25a0054",
+  "dependencies": [
+   "auditFamily/Grid",
+   "auditSlots1/Depth"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Variance.concentrated",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Variance.fixed_band_cost",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditGen/Smooth": {
+  "file": "gn53/Gen/Smooth.lean",
+  "digest": "600f559fc09d34b93031a292b5c4d606b1a3618ed54638150623dd997aff1c99",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.ChenSmooth.mixed",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenSmooth.pivot",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenSmooth.cube_deriv",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenSmooth.saving",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditGen/Credit": {
+  "file": "gn53/Gen/Credit.lean",
+  "digest": "38f51d3c318e234f30c81fcb5ba5607235c54071d9ade0b42696d1e3cf50ac83",
+  "dependencies": [
+   "auditGen/Smooth"
+  ],
+  "queries": [
+   [
+    "GN53.ChenSmooth.restrict_cube",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenSmooth.positive_needs_two",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenSmooth.unique",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenSmooth.negative",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/HighRank": {
+  "file": "gn53/Rank/HighRank.lean",
+  "digest": "665265ab7e2e65bbd1a3e0c9d3cde01c71c6f0cc2433a30777e2e3080b89127c",
+  "dependencies": [
+   "auditAvg/HighEnergy"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.independent",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/HighJoin": {
+  "file": "gn53/Rank/HighJoin.lean",
+  "digest": "4ea4283486a73705c33a75b8876fcea0515f783a9223afb7c27efd9fa9db69f6",
+  "dependencies": [
+   "auditRank/HighRank",
+   "auditOptimal/Units"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.concat_free",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/HighAssemble": {
+  "file": "gn53/Rank/HighAssemble.lean",
+  "digest": "ae7bf21c4634a3f3086f17c6be1ec7d758a9a249033ee199f1aca8c2c858be36",
+  "dependencies": [
+   "auditRank/HighJoin"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.assemble",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditLink/HighBins": {
+  "file": "gn53/Link/HighBins.lean",
+  "digest": "5c136ee2bfc249bb7114e290c64182a286a6456ca6671d532b45658b6146d347",
+  "dependencies": [
+   "auditRank/HighAssemble"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.from_bins",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditLink/HighFixed": {
+  "file": "gn53/Link/HighFixed.lean",
+  "digest": "9fe5adb03ea5a5e0b86a29b66d3c91f23a608b1cf6edf478922ee1f03e8ef63d",
+  "dependencies": [
+   "auditLink/HighBins",
+   "auditOptimal/Retained"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.fixed_from_bins",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.High.bucket_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/AverageDegree": {
+  "file": "gn53/Rank/AverageDegree.lean",
+  "digest": "37240fe5a4b8f1380a286d81bb5d8ddce66667f43584d45f67f4e1e9331d4874",
+  "dependencies": [
+   "auditAvg/MeanCost"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Avg.average_degree",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/BridgeWords": {
+  "file": "gn53/Rank/BridgeWords.lean",
+  "digest": "a29263fdac567d96eb6747ee3c88712a9de3f811025b7604defbdda78830d875",
+  "dependencies": [
+   "auditRank/AverageDegree"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Words.full_circle",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Words.bridge",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/BandDegree": {
+  "file": "gn53/Rank/BandDegree.lean",
+  "digest": "7437d8d89908d4336c295433b433ad7e95c3ab0f3b1d3ffc772b8538fb42d420",
+  "dependencies": [
+   "auditSparse/SparseDegree"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Band.neighbours",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditLink/SparseApplications": {
+  "file": "gn53/Link/SparseApplications.lean",
+  "digest": "a79ff09ba376215490d5d5d6b10084d32b7ad55714d58544ae0fd19fe760f3b6",
+  "dependencies": [
+   "auditRank/BridgeWords",
+   "auditRank/BandDegree"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Band.chain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.Band.margin",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.deleted",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.General.Sparse.right_edge",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditLink/SplitEnergy": {
+  "file": "gn53/Link/SplitEnergy.lean",
+  "digest": "70a83d4d5c7da438eb16970e51c9a09acf54fbb4a5e63c89bf5f19d5d03788e2",
+  "dependencies": [
+   "auditAvg/HighEnergy"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.energy_pairs",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.High.energy_binomial",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.High.energy_split",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Reserve11": {
+  "file": "gn53/Many/Reserve11.lean",
+  "digest": "422dcc881b4d40a6581a12e3e346bce70a6fe7f608735d0ffd92c4dfae257fd4",
+  "dependencies": [
+   "auditMany/Point11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.share",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.avoid",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditMany/Many11": {
+  "file": "gn53/Many/Many11.lean",
+  "digest": "d3731ca742833413413616a2d60c4a1f639557a104c28a542ae1d87fcbc34576",
+  "dependencies": [
+   "auditMany/Reserve11"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Fresh.pack",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Fresh.many_forced",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/BonusDouble": {
+  "file": "gn53/Optimal/BonusDouble.lean",
+  "digest": "b098f59ebba5f67b787c6251178bb7c9e1d7a8110dc81b0ed1f92ceeef36afac",
+  "dependencies": [
+   "auditOptimal/Bonus",
+   "auditSlots1/Almost"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.bonus_double",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots1/Pointwise": {
+  "file": "gn53/Slots1/Pointwise.lean",
+  "digest": "270fbc33c96f6b69401e7cfcb3c8ea95293e78601e147b2bd4172483576791a5",
+  "dependencies": [
+   "auditSlots1/Window",
+   "audit10/Triple10"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.narrow_three",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/BonusThree": {
+  "file": "gn53/Optimal/BonusThree.lean",
+  "digest": "c2c9cfa4217cadc484538621d3696f37000d66301f5b20861e20cc3586c78e79",
+  "dependencies": [
+   "auditOptimal/Bonus",
+   "auditSlots1/Pointwise"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.bonus_three",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Compact": {
+  "file": "gn53/Optimal/Compact.lean",
+  "digest": "3e8d6d605544550a069b037ba01f14d38ff170eef133d5bdefac8272af33f65b",
+  "dependencies": [
+   "audit9/Core9"
+  ],
+  "queries": [
+   [
+    "GN53.Packets.Compact.count_to_size",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Compact.local_gap",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Compact.narrow",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Packets.Compact.small_supply",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOptimal/Outcome": {
+  "file": "gn53/Optimal/Outcome.lean",
+  "digest": "09e7c96a63933c0bceaa8acc67b34745bc29067a8896c1a25de2b20428012dea",
+  "dependencies": [
+   "auditOptimal/Apply",
+   "auditOptimal/Compact",
+   "auditChen/Bands"
+  ],
+  "queries": [
+   [
+    "GN53.ChenGrid.choose",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenGrid.homogeneous",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOrtho/LocalEnergy": {
+  "file": "gn53/Ortho/LocalEnergy.lean",
+  "digest": "9741df9c8093e3f164309a3e3b623bb118c6e2c7dea5661a8ba700a0d356900e",
+  "dependencies": [
+   "auditLink/SplitEnergy"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.dense_energy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.High.dense_threshold",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOrtho/DropBins": {
+  "file": "gn53/Ortho/DropBins.lean",
+  "digest": "8bf662371f72b618333e6585bf34e88a3278d85667a651ffea12be24ab3edbba",
+  "dependencies": [
+   "auditOrtho/LocalEnergy"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.keep_points",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.High.many_bins",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditOrtho/RootOrth": {
+  "file": "gn53/Ortho/RootOrth.lean",
+  "digest": "6e6b9aefce71ef7f8c0e1bded3eedafca4a6de92866dd6cde78b1670866c4ccb",
+  "dependencies": [
+   "auditTwin/Admissible"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.crt_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.orthogonal",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPhase/SlopeEnds": {
+  "file": "gn53/Phase/SlopeEnds.lean",
+  "digest": "d0bee99d3be6e829ebbb23e27ec91abf163cf2218c77a615d7104b57bbefe11e",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.RandomSlope.low_separated",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.RandomSlope.high_separated",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.RandomSlope.large_moduli",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/LocalI": {
+  "file": "gn53/Prune/LocalI.lean",
+  "digest": "499258c58f72a17eb11329656352f691683302ab581d50976ad96caf35e3f117",
+  "dependencies": [
+   "audit12/Probe"
+  ],
+  "queries": [
+   [
+    "GN53.ChenProbe.restricted",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.identity",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.typeI_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenProbe.residual_pressure",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/TwinTwo": {
+  "file": "gn53/Twin/TwinTwo.lean",
+  "digest": "d382d19900f2fa367728d16c6aab80815f88907af0ea426c0a6e71408a27871a",
+  "dependencies": [
+   "auditTwin/PairMass",
+   "auditTwin/Longer"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.double_two",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditPrune/SecondBound": {
+  "file": "gn53/Prune/SecondBound.lean",
+  "digest": "f4c24e3582cbff5c0a4b36c9e532cae011cb77b7e86b6d9fc521b7e3fdc2671e",
+  "dependencies": [
+   "auditTwin/TwinTwo"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Second.bounds",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Second.unbounded_gain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Second.limits",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditQuad/Greedy": {
+  "file": "gn53/Quad/Greedy.lean",
+  "digest": "e0f3b00a8348d525e68b9ff45d699cc8a6effddaafb9cec6695197a419f270db",
+  "dependencies": [
+   "auditSweep/Resolve"
+  ],
+  "queries": [
+   [
+    "GN53.General.Sparse.Quad.prune_greedy",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRank/Over": {
+  "file": "gn53/Rank/Over.lean",
+  "digest": "bcdecae2a52a714c6d38144b812ed737cefeab6a8812db0c216ddf45974b6eaf",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.ChenPair.heavy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.ChenPair.proportion",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSift/DenseCells": {
+  "file": "gn53/Sift/DenseCells.lean",
+  "digest": "8aa3ba2eb023d128350dbcaedd42c75007e906b371c4e0b57863e49ec9cfa1f5",
+  "dependencies": [
+   "auditLink/HighFixed",
+   "auditOrtho/LocalEnergy"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.dense_cell",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.High.fixed_good",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSift/AggregateBins": {
+  "file": "gn53/Sift/AggregateBins.lean",
+  "digest": "6bab285d9b92d39be1d6f4c46ed5949e3adcd3a28e84e72097c568ba7de5aa0c",
+  "dependencies": [
+   "auditOrtho/DropBins",
+   "auditSift/DenseCells"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.aggregated",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRoot/OffsetCode": {
+  "file": "gn53/Root/OffsetCode.lean",
+  "digest": "410b4a0c61727a1930f59a2640bf48e7701c2178e12d5c285dde5258135461ae",
+  "dependencies": [
+   "auditSift/AggregateBins"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.pattern_count",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRoot/OffsetMoment": {
+  "file": "gn53/Root/OffsetMoment.lean",
+  "digest": "7545bd09763a87bd7de4073a878489a894da4019908869525b3710506cf7d156",
+  "dependencies": [
+   "auditRoot/OffsetCode"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.moment_offsets",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRoot/OffsetPairs": {
+  "file": "gn53/Root/OffsetPairs.lean",
+  "digest": "bc5f13edca9e6a3ba71466d30ddf5a3b5cee73337ef26c6ba120c7051361f080",
+  "dependencies": [
+   "auditRoot/OffsetCode"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.pair_offsets",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSift/RootSum": {
+  "file": "gn53/Sift/RootSum.lean",
+  "digest": "649ecff690f6f6b3d9d4e01f7bb7ca3f476d5731845f940048b02c7a65814bc1",
+  "dependencies": [
+   "auditOrtho/RootOrth"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.pair_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.square_sum",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSift/FixedShifts": {
+  "file": "gn53/Sift/FixedShifts.lean",
+  "digest": "b6582c06bdb58cba7efa9d3d84a2b677a894b8c0e13553e0f0c7e33240e08d6a",
+  "dependencies": [
+   "auditSift/RootSum"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.G_one",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.root_sieve",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.fixed_shifts",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRoot/RootEuler": {
+  "file": "gn53/Root/RootEuler.lean",
+  "digest": "f1906012fb68b814baacf0d1752165ac1b1219d193e1b0a30aa6844f7f8822b7",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.Input.CentralSelberg.weighted_harmonic",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.Input.CentralSelberg.powerset_moment",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.Input.CentralSelberg.harmonic_product",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRoot/RootMass": {
+  "file": "gn53/Root/RootMass.lean",
+  "digest": "6fd92d7cceee51bd799370108bf4d494f5dc4e67b2cfc803b80460dd3b640cdb",
+  "dependencies": [
+   "auditSift/FixedShifts",
+   "auditRoot/RootEuler"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.retained_mass",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditRoot/RootBound": {
+  "file": "gn53/Root/RootBound.lean",
+  "digest": "e20a9c75f375790333926e711d0d72ee6aeadb2e24841097a0e0303c0c132d87",
+  "dependencies": [
+   "auditRoot/RootMass"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.mass_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.shifted_upper",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditUniform/RootTags": {
+  "file": "gn53/Uniform/RootTags.lean",
+  "digest": "e97d0fb46bdf76b355b34ba8150ebf16f756d7817bc89457085cdefe02d296bd",
+  "dependencies": [
+   "auditSift/FixedShifts"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.bad_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.roots_count",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/ProductLimit": {
+  "file": "gn53/Twin/ProductLimit.lean",
+  "digest": "dbddf00515414c55a9bf8ee6d5459acb514f71056622d585d494e6cb80dec256",
+  "dependencies": [
+   "audit9/Base9",
+   "auditOptimal/Wheel"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.product_limit",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditUniform/RootLoss": {
+  "file": "gn53/Uniform/RootLoss.lean",
+  "digest": "52bf9b854c62c8bb880b96316d640a00190c09f8f4277d01c0d7b1b5a78d4eb6",
+  "dependencies": [
+   "auditRoot/RootBound",
+   "auditTwin/ProductLimit"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.loss_floor",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.fixed_dimensional",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditUniform/RootUniform": {
+  "file": "gn53/Uniform/RootUniform.lean",
+  "digest": "92eef3db23e8f453d46664c7a741b10389051b305876a158ccce5645964b29d5",
+  "dependencies": [
+   "auditUniform/RootTags",
+   "auditUniform/RootLoss",
+   "auditRoot/OffsetCode",
+   "auditLink/HighFixed"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.Energy.uniform_sieve",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.eligible_keep",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.Energy.layer_uniform",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditUniform/OffsetFixed": {
+  "file": "gn53/Uniform/OffsetFixed.lean",
+  "digest": "3305d1bafad0041fcb6acfd95ed3e1751d2e90ea18157221bbb1ab3addf3c7c4",
+  "dependencies": [
+   "auditRoot/OffsetPairs",
+   "auditRoot/OffsetMoment"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.offset_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditScreen/Screened": {
+  "file": "gn53/Screen/Screened.lean",
+  "digest": "77b89ac26af69f01a22a80bbc11128b35a6dfafc1bcd8e47371e4d0b304b43d9",
+  "dependencies": [
+   "auditUniform/RootUniform",
+   "auditUniform/OffsetFixed"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.High.screened_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots2/StrongThree": {
+  "file": "gn53/Slots2/StrongThree.lean",
+  "digest": "a773d0460ccc44f4740ea2d0074e7e007ddcb70322e9f70add4cbbed2b80600a",
+  "dependencies": [
+   "auditSlots2/Strong",
+   "auditSlots1/Pointwise"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.strong_three",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditSlots4/MaxThree": {
+  "file": "gn53/Slots4/MaxThree.lean",
+  "digest": "354d6c5dfb1d44826ed32f7f22e3baf2ce754e0c4a33de27d24d6a00a1c044e5",
+  "dependencies": [
+   "auditSlots3/Capacity",
+   "auditSlots2/StrongThree"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.actual_three",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.three_rate",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditTwin/Obstruction": {
+  "file": "gn53/Twin/Obstruction.lean",
+  "digest": "cfbad746604b5a76e22f236161a48e60d0e4859a6c6ac6ff1887c3226aa99a44",
+  "dependencies": [
+   "auditTwin/ProductLimit",
+   "auditOptimal/Bonus"
+  ],
+  "queries": [
+   [
+    "GN53.Slots.unit_limit",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Slots.one_class_limit",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditUniform/Debit14": {
+  "file": "gn53/Uniform/Debit14.lean",
+  "digest": "d96a507693e34e615d1dc9a840cde7769ff30436bdce545703418656d5f738a6",
+  "dependencies": [
+   "auditCurve/Roots14",
+   "auditCurve/Sum14"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.unit_tax",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.bill",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditUniform/Keep14": {
+  "file": "gn53/Uniform/Keep14.lean",
+  "digest": "4535ffbcf13c41d34e1ff543863ef5be0a1a25b407a17fa58dfbbed7016029da",
+  "dependencies": [
+   "auditUniform/Debit14"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.sweep_small",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.keep_idx",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.keep_sum",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "auditUniform/Force14": {
+  "file": "gn53/Uniform/Force14.lean",
+  "digest": "3d8f3de18c088c285de8e4716e0c298e8dbb4f2364943b3b2c7637c1f7616501",
+  "dependencies": [
+   "auditUniform/Keep14",
+   "auditCurve/Slim14",
+   "auditForce/Bands13"
+  ],
+  "queries": [
+   [
+    "GN53.Narrow.detect",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.small_total",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "GN53.Narrow.forced_core",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ },
+ "josephus/MatrixPartial": {
+  "file": "josephus/MatrixPartial.lean",
+  "digest": "a1a23003b7f709500234fdd14d81b4ceac504ce1f52fd2a290e243b512dee2e0",
+  "dependencies": [
+   "Mathlib"
+  ],
+  "queries": [
+   [
+    "Josephus.size",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.label_le",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.reduction",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.positions",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.accounting",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.loss_arithmetic",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.example_cover",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.rough_eq",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.modular_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.block_iff",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.no_size_cover",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.window",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.defeat_set",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.five_extra",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.handshake",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.incidence_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.wins_induced",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.allowed_induced",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.delete_left",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.large_independent",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.matching_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.vertex_toll",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.layer_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.moment_class",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.triple_pin",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.pattern_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.pattern_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.weighted_triples",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.correlated",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.prefix_exact",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.prefix_obstruction",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.support_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.two_band",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.order_floor",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.clean_edges",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.component_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.per_prime",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.one_component_per_prime",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.near_cap",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.near_one",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.sum_pinned",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.near_spacing",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.band_uniform",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.exception_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.block_cover",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.tree_sieve",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.exception_density",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.correction",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.outer_width",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.strict_outer_sum",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.outer_sum_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.defect_identity",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.rectangle_obstruction",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.odd_residue",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.even_pair_pin",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.coverage_exact",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.incremental",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.wheel_size",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.wheel_joint",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.fresh_coverage",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.early_sub",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.bucket_max",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.joint_tree_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.one_from_fifty",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.one_from_fortyfive",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.sparse_obstruction",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.two_from_fortyfive",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.one_from_fortyseven_of_labels",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Range47.seat_range",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Range47.singleton_47_49",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.one_from_fortyseven",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.first_partition",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.first_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.exact_rebate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.leaf_rebate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.matching_rebate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.pack_rebate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.seat_cap_47",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.get_decomp",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.common_factor_47",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.cross_order",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.cross_pin",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.star_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.choose_marks",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.primes_injective",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.prime_pool",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.matching_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.keep_leaf",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.keep_doubles",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.keep_exact",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.keep_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.crossTable_size",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.crossTable_disjoint",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.crossTable_total",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.failure_table",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.five_pair_cost",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.steep_drop",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.jump_budget",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.separated_slope",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.forest_cost",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.forest_dual",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.positive_steps",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.large_prime_run",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.progression_area",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.no_eleven",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.residue_three",
+    "propext, Quot.sound"
+   ],
+   [
+    "Josephus.twelve_gap",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.reverse_twelve",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.ordered_factors_112",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.curvature_scale",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.reverse_square",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.no_reverse",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.ordered_factors_86",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.reverse_joint",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "All47.seat_range",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "All47.singleton_from_47",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "ImprovedRange.labels80",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "ImprovedRange.scale84",
+    "propext"
+   ],
+   [
+    "ImprovedRange.scale80",
+    "propext"
+   ],
+   [
+    "Josephus.ordered_factors_80",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.ordered_factors_84",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.dyadic_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.dyadic_upper",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.bin_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.event_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.box_range",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.small_labels",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.pool_unique",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.common_input",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.strict_crowd",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.pool_middle",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.pool_bad",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.steep_order",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.flat_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.ordered_except",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.many_free",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.rich_spec",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.strict_mass",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.keep_ledger",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.rich_transfer",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.quota_cut",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.quota_dual",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.inactive_floor",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.price_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.residue_cut",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.charge_inj",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.potential",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.robust",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.gcd_factor_set",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.find_divisor",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.bulk_card",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.bulk_window",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.shared_cap",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.shared_clear",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.shared_steps",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.group_root",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.group_code",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.batch_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.batch_certificate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.infer_marks",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.grid_steps",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.band_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.band_steps",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.score_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.frozen_of_score",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.edge_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.edge_steps",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.pair_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.joint_lower",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.frozen_of_joint",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.edge_div_join",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.charges_join",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.block_rebate",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.reserved_count",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.reserved_price",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.remaining_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.rebate_total",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.check_iff",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.gentle_unique",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.gentle_band",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.log_excess",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.hit_partition",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.joint_accuracy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.original_scales",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.all_wins_remain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.source_data",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.strip_precision",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.exact_chunk",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.partition_formula",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.two_cost",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.many_cost",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.strip_gain",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.strip_sufficient",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.mask_exists",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.mask_product",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.gentle_sign",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.correct_sign",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.signed_accuracy",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.double_chunk",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.test_bit",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.rank_probe",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.rank_split",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.orient",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.boundary",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.activeSign",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.thin_eq",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.defect",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.radical_bound",
+    "propext, Classical.choice, Quot.sound"
+   ],
+   [
+    "Josephus.split_radical",
+    "propext, Classical.choice, Quot.sound"
+   ]
+  ],
+  "pure": []
+ }
+}

@@ -1,0 +1,276 @@
+{
+ "AnalyticNumberTheory.AnalyticTools.Summation.Abel": {
+  "original": "0969f7a1aa6680fd039703d0b73377a21c0e722c56263da397a5eb4c38846d73",
+  "adapted": "37c7b8ed01ce3f13178d5f6e78ab73c778b3fb0e110124b1872a58d3fb6b9dcf",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": [
+   [
+    1020,
+    "    (hw0 : ∀ n, 0 ≤ w n) {m b : ℕ} (hm : m ≤ b) {C : ℝ} (_hC : 0≤C)\n"
+   ]
+  ]
+ },
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory": {
+  "original": "f1675c12ecb682002d2f610ca4ae62ee10ba2e3e3a9ffcfd841063b3394f5c20",
+  "adapted": "0957fd9668ecc83aa46732f9e7d640fb2ab1ba05e488e24fa393589e77b680b2",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletSeries.Operations": {
+  "original": "f93692ac989ae58171fab8a3a2f67e2ff09812dadaef59e51476978cf41609b3",
+  "adapted": "c3593ae87f2ecc95ca26d5ff68849c27246ad83c2653f021890ac127d033f697",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletSeries.Convergence": {
+  "original": "b709771e9d0cc068f9c8708dbb8c048fd8055de9e90850858d6e60e1a2b22458",
+  "adapted": "84764f16f73b1e9542bb343573fca5ad1270dac38c4313624a075c3adb08f2d6",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletSeries.Perron": {
+  "original": "1bcd9b6f7c7e8be9b123cac393a6376fc285ad5c7ab9e7cfcb4ff538c8fe32de",
+  "adapted": "f3fd0d13b7410e2f806f62790daf49404a6396833958deb036a2785ea8a8e09a",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.Transforms": {
+  "original": "8a4d3eaf8eb02ad874c544074ea85349ef3b8fcdc4e5c1d8702af366adf23bec",
+  "adapted": "b747d765e677ea005c6cca6f3098d2e2a658a2bd808e0252eee0bb2b9babc125",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin": {
+  "original": "bf1bdaff614fafc7fe0dac894a0f08b9a1552f753b08298e2c4e1a5591f24f37",
+  "adapted": "5bdc6372dd794ed3de87924c5f24369553f3827ebee745b075e06b51338f9de4",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.Gamma.Basic": {
+  "original": "4534a7cc4fa715479221691c5cebac13eb53483dd24993fe644849616f001aa7",
+  "adapted": "a705a2b0464601f3c485da47075fd2349b295b3e6bf3cda871157d80b954df8b",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling": {
+  "original": "613307d2d1d748e52812caf43157589b11be834550f242f376afaa7b67cf7e14",
+  "adapted": "9c07ea9ba2e7ee0f6e051f9e8d061aa97f3e8d74123e7fc891eaa2deac5cbbdc",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order": {
+  "original": "27fbe7f70dce47c28ebdcf1c76132d8dfaa17be5ad45175fbb9083fe00538d70",
+  "adapted": "d78c0a838b18d21848659c81bc11b2382dac304009f06038e38345b6107d5450",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.RiemannZeta.FunctionalEquation": {
+  "original": "9625ae4a756418e5c4834cc822b79787bff81a3e4652907ff705f002cac7dc5c",
+  "adapted": "1b4d1d33a26a79d8d26fa29fde60790e3f5d4a5612c9c602aef22e3b19a9067a",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof": {
+  "original": "67691861e774788b512281ec61310c92de67f62bd34523ceb15e79e83d7dc5c0",
+  "adapted": "82b2facbe93a6e843bceb9caf13aa63707ffbd25a92c4e5b76f968786f0de5a6",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletSeries.VerticalOrder": {
+  "original": "7b6efbdd72168983025bb22ddf0ba1926f466ae806db9b97ea7e339f37b6e242",
+  "adapted": "aa6f98af094d897057b2c80f95629d1d4fc77974a34059f6a36db4eff8a1c8dc",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.RiemannZeta.PoleAndBounds": {
+  "original": "4490339684986fe5f9449edb16c7ff86c9dbfa4dffd55dd56e13b03eac4db54c",
+  "adapted": "557802c21a5bf8c42cfe0be63f32852be2f77dfe7f4336ae6e1f64eaf3789fa5",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.Chebyshev": {
+  "original": "15d5e15270646d017b89d8a6417339cda491c54c872be154552ab8afd6e7c2bd",
+  "adapted": "462b905ca48216c6e8a2c9ce875c5d8c398f4e653907e38ed3bf7dad3ebe3237",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron": {
+  "original": "44f75191ce8b487869dd22f1d07cadc27587415b2d3a2009ff8c5db72916d030",
+  "adapted": "c7a24751c152a95738c5ee64b9a9d86b738b5a39c75c92a122d889ee695c2750",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": [
+   [
+    196,
+    "\n"
+   ]
+  ]
+ },
+ "AnalyticNumberTheory.DirichletSeries.PerronRectangle": {
+  "original": "d1893973ea2caaa5a4ba55a073ed8d1553de42b17f71dc28f49abd4a69722dfd",
+  "adapted": "dcb85a8279300e20c1a0efdeac74e5fd18516bc6e4c80c99d1ab5af2b0fb59c5",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions": {
+  "original": "cfba1b4cfbbd932b7e0f1920669ffd5f404802c67a4355141be61efe9ab799c4",
+  "adapted": "6dea77bb777dc765a1067a50e990e33f88cab065b4484ef23c4cd2c55bc1733f",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.TwistedPerron": {
+  "original": "1070ff0058c91fe0c18790c5b38f4878ec1da00441566c8f1077ab60547b505c",
+  "adapted": "3766e8dd55618d96fbf397466a9d4c8f0706c6f72c83883f16650223ca73e3ab",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem": {
+  "original": "ee8511caba3ccf1e68a2cc7065ee5068228f7fdd0d7f77a75e0325cf60ecc247",
+  "adapted": "ff2ef8fea2f3d39b11263f397ccee3084e345d9a01939efd71b2ef3310f5986e",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletSeries.EulerProduct": {
+  "original": "35c6b779637e837ae30f9d509ecf4694b490d1dafc0a6621430848ff03236b0c",
+  "adapted": "4e91e03f78c7d61749aae6328014ea75361c450e344958b25077945243aa2a04",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletLFunctions.Characters": {
+  "original": "5c3cb150687af4166c9a9782c1fa41ba73518a7bd9e54b7d70aa45def31c795a",
+  "adapted": "dceda5054c21a97df92933d7d732d0b39c72041f25613482b3512681cabc0aa9",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletLFunctions.CharacterSums": {
+  "original": "f23bfe168a09e8d5e379eebb4a6315aed0f046ca87b4ac40de08eab9ba137302",
+  "adapted": "2f8831d89b25308970acbb6edcbebac614cf191153acef39a930eabaf9e5788e",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation": {
+  "original": "72b6ae87751a35f2d7bff38ef5cd0ab7e9b86fa545e354510d96878ba6e065c6",
+  "adapted": "6a577cd50a327dfac8915a0eb45ae8f45000b41757b5346f684ee7abe726e0a4",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": [
+   [
+    3085,
+    "  let : NeZero χ.conductor := ⟨χ.conductor_ne_zero⟩\n"
+   ]
+  ]
+ },
+ "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion": {
+  "original": "a4b512a8b56401fb2858960567bfdd65a162b00dda052dc31f6abcee6bbc9373",
+  "adapted": "90f909e6842a655605f7e6a65aba7fd3796ec412162af382469a39cf167c09cb",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": [
+   [
+    5010,
+    "      (norm_nonneg _) (by positivity)) (page_LFunction_ball_bound hprod z hz) (norm_nonneg _) (by positivity) using 1 ; ring\n"
+   ]
+  ]
+ },
+ "AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle": {
+  "original": "95fd6aa83bb76d0a3284248115439c8d4a2fffa35754dfedea75d3bfa4bbabfe",
+  "adapted": "82b632059a005916e1301e512673fcfef2b3eafd9ce92ed44ccb747c8a048af0",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion": {
+  "original": "695c82fd1956b227b86f6ae6e5662b87cf7920cdf3182705ef7b853aa57707d6",
+  "adapted": "e34ba9b30addb787016b3782c2012472bdf7eb2c5d149caf5822ac6490bf66e1",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz": {
+  "original": "b26ee7982050ef047798f5e34d503c679a872640d2a8b69f242e30edc71a89e6",
+  "adapted": "6a639356313c064b53f6a8f4d3b08fdfc7183f697882345d6c0df1b39017c40a",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": [
+   [
+    32,
+    "  intro N q _ χ hχ x y hx hreg\n"
+   ],
+   [
+    33,
+    "\n"
+   ]
+  ]
+ },
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovSmallConductors": {
+  "original": "81cfbcff02f00d74b62b5bf50c9f32253238b8d3d2037f448b9a1a223c834e3b",
+  "adapted": "0cfd32c52b18a0cf9c916f05cc5837d7680388bef28696a88f53285fed5838ac",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen": {
+  "original": "c3075c1fa3981931bddac451e77df545c62ea2fd55fe2d92f49930cbf14b12e0",
+  "adapted": "c28b9b1a226c431ee3df3eb35fb0d0b95fded7684e272a105621f17d8d0a528a",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalsAndLinnik": {
+  "original": "a9247492a51f3eecbb163bce460c3f5feb48364a31a04b7372f11d8fdf1ebe49",
+  "adapted": "7b62c3ff03f4649fb6539309a2b39c1debb4e9749791eded64f0107704929b2e",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovReduction": {
+  "original": "281c12daff3567a56e621b7ef640a67a3d991e8098c3a99bf8c5ed29af5c90cf",
+  "adapted": "b51cd6c8abf3008ed2f8b21c1f2f9f5808a9c480c9f273d73b2be75d37c6dd49",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.DirichletLFunctions.GaussSums": {
+  "original": "31654dd634b04e4ad2841aa2ccdd55a67fde18c02e124486e14b22778b4d2645",
+  "adapted": "12ca1ad8b7ee4037a80ee07224080bc857610399b6f882da3830cf0ccaa033e1",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.SieveMethods.LargeSieve": {
+  "original": "15d3a1c0c8806450bcc30428d724a99b6805418dee3ffa45a05792ea47ac34fc",
+  "adapted": "71fc135a28841ef3169d9b9a312b877d0870c65f426fe7050b24fc1fadb09e3b",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": [
+   [
+    3715,
+    "  rw [sq];gcongr \n"
+   ]
+  ]
+ },
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear": {
+  "original": "badfe018524f1c88144b0e58ac285e0030c162a5e2ed55620d50670e1c12c20e",
+  "adapted": "74c26c618c70a33f22593c2291f6e17215c2f41444617bceaeea165de377db37",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums": {
+  "original": "e541d7efc77e644a1d5dc7c286ac698adb20fc201b17e605ff9ce80a0293e275",
+  "adapted": "8d47febc1f05ce023f2a26e602955cbd8f9679084b726bf76c83450416627cae",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.ExponentialSums.VaughanIdentity": {
+  "original": "49afdcc73e94d6fd50166cc306a238fab2ccc2bfe87d01f910f99b926eea0934",
+  "adapted": "7925417b4e0d7691a646316be766c9fbb7854353190e56fdfa2dac0af0c0028e",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovTypeI": {
+  "original": "aa2843f4fc8858e03588bfcd02c26ceacbbf832361c18789c442c67ebb1e9500",
+  "adapted": "335883f327d87be346458ff63d45a57addcc020c7a1d1a04e3ad83ea2e13e67c",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovTypeII": {
+  "original": "d265b4e5691ce6db47fd8351bcbb6018c8532f71862b51c84f8b7106e7bc289e",
+  "adapted": "ca3005828a4d031d05f8100906790b42c5d9bcb73c80cfb8e9b808249d74c047",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ },
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradov": {
+  "original": "c07914aea5118d27300053fec4a5c84a5e1327ac562ae7d6dab3fca90ef36ab7",
+  "adapted": "3fdabd88c403086f6f6572eed478f5cfd66f9f138ab9602a6700efc993ad7634",
+  "notice": "-- Adapted from lixiang90/AnalyticNumberTheory-Lean under Apache 2.0, see antsrc/LICENSE. Local changes for Lean 4.36 strict lints and imports.\n",
+  "edits": []
+ }
+}
