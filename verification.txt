@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+22 groups, trial division, reconstructed layers, normal equations, variance and score verified
+524288 row 1 hidden columns [0, 1, 2, 3, 4, 5] withheld records 106 verified
+524290 row 4 hidden columns [0, 2, 3, 5, 6, 7] withheld records 176 verified
+524294 row 1 hidden columns [0, 1, 3, 4, 5, 7] withheld records 109 verified
+524312 row 3 hidden columns [0, 1, 2, 4, 5, 6] withheld records 102 verified
+524346 row 3 hidden columns [0, 1, 2, 3, 5, 6, 7] withheld records 262 verified
+Conjectures/Goldbach/ChenProgressionsNThirtieth/Core fd814705a8664b315f3b8cd79f667aac3358ce9500571649a9bdd8867ba2cd3c 0 OK
+Conjectures/Goldbach/VaughanHighExactSplit 61b740a0e966ccb5bf6f01faa76b14ce748a441bfeebfb4ea2eefad609020657 0 OK
+tensor/Round5 0a9351bdaca82dd91645f128cace7402fd9e46d92cf4253e579ff0e4056f8689 110 OK
+tensor/Optimal f1466403c657d768c199e0a00638e8e9661018ffa539792de19e76e732e55aff 2 OK
+tensor/Wheel 182ac008550c7d2fb710b58bf97dc7ee61e7b93308536d0e464e991cee15a237 2 OK
+tensor/Sift fa55c9dacc4c1d42ecfb01b3fbb72e2fd48ab318ca58c954a4fb2dcc4d78a9bc 3 OK
+tensor/ForcedPair 3f8a126e75fb74c1fa992f98411e18900dd8698fe97a28b6206f2765766f58ba 1 OK
+tensor/Stripe 22a68b9e95c78429b9707496eec1bf608ae92e02fd74382619c745c374a46dc4 3 OK
+chord/Chord 08088788d6de30962afd10fcd604026201bda5cfde0d286a60c34479d749774a 6 OK
+chord/Concentration 6bb455ddfa26ae1d586467cfa175ee4f357885320b3c68be6e101f7b5ce643e5 5 OK
+chord/Mirror d3bdcd92887ffa99b887fde7cc8559176ef69a03fa1ae56db54c5541dd9c6783 7 OK
+chord/Collision ae1ef396ea2cde933f873a166c9d4796f2e6c4f97be888cc6a14a68d623e650b 4 OK
+chord/Residue3 11d4ac49320415aa654e18bba0d972e14d8526ef3d1d18381145accba96cbd65 2 OK
+chord/Signed 2baa986dce400eab95082308a6040b5ea997b431c22770a1f87c8daa03bc0d16 14 OK
+chord/Shift f0469cfc293bb0976f9b16df6a73171d25f280d8cee1a82f9b70f9968e7278d2 1 OK
+chord/Star 118ddbff98f07380c04dfca2b9465f0a04db61405f823ad89c35701ac6526ec4 4 OK
+chord/Jump 94370c3610de493691b7a240083303bec705f06525c5ce539da196b8c91d8375 2 OK
+chord/Isolation 1c6e8cea2722e147c780bf9066892878c550bb5c86511217560d921db5632145 4 OK
+chord/Rough 0c58c9e61df12fdd95181615bdb95acac5be9aa4ef57d1442b7e813e62adeed6 2 OK
+chord/Anchor 62aeaa2d367b61d59953eef19e70a34fc0d80ad4ce74a8c30a6cc969955ec520 5 OK
+Local #print axioms checks: 177
