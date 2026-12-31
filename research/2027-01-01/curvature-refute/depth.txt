@@ -1,0 +1,24 @@
+k=25 n=60119912 S=522735108 maxGap=1342176 points=82667
+forward=0 edges=0
+forward=20000 edges=343405350
+forward=40000 edges=808707663
+forward=60000 edges=1246146665
+forward=80000 edges=1665709047
+backward=80000 edges=54623563
+backward=60000 edges=474182036
+backward=40000 edges=911623267
+backward=20000 edges=1376927261
+backward=0 edges=1720309052
+length=354 edges=1720309052 support=1171 OK
+k=25 n=60119912 S=509069442 maxGap=1342176 points=81496
+forward=0 edges=0
+forward=20000 edges=331420838
+forward=40000 edges=776899852
+forward=60000 edges=1209206042
+forward=80000 edges=1624939869
+backward=80000 edges=30022404
+backward=60000 edges=445753331
+backward=40000 edges=878059927
+backward=20000 edges=1323544286
+backward=0 edges=1654939634
+length=339 edges=1654939634 support=6188 OK

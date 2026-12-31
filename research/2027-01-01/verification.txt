@@ -1,0 +1,92 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+josephus-refute/SharedWheel.lean 4bc87df7bf1b6a366665fd7ee4e19a6970325e23ae70df11334879785ac8e671 2 OK
+'SharedWheel.union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SharedWheel.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+josephus-refute/MultiTree.lean f8554aeb516e81ba599be2ffd7f97a81b3b6279fe9654f61ee1719dd48b5ff26 2 OK
+'GN54Multi.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GN54Multi.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+josephus-refute/SecondCharge.lean 99c5e7bf970f6b9a52603a4e72a5def402f579be93cbc1dd6ff9e1ac31ca5be5 2 OK
+'GN54Second.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GN54Second.unique_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+josephus-refute/ParityEdge.lean 3e55bae614d62434446063f2271ff887fd5e1cc0ba9d7565051b24a036c315e6 4 OK
+'GN54ParityEdge.single' depends on axioms: [propext]
+'GN54ParityEdge.block' depends on axioms: [propext]
+'GN54ParityEdge.price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GN54ParityEdge.strict_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Group josephus-refute 10
+curvature-refute/PruneLane.lean 113d48e00e6da295e451bb76c72bc2dba174a39fb65e4f4c8a860cf57c3f503c 5 OK
+'PruneLane.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PruneLane.cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PruneLane.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PruneLane.refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PruneLane.energies' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature-refute/PeelCore.lean ba8bac1fd95de685ae50f34d5dcb935217b093756d0c3d34758b6b9a9beaa4d8 5 OK
+'PeelCore.once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelCore.exact_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelCore.increasing' depends on axioms: [propext, Quot.sound]
+'PeelCore.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelCore.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature-refute/PeelCharge.lean caae7f841eae19d90c636416f36525c41297fd0a78c54bc72fd3aff581d18ceb 8 OK
+'PeelCharge.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelCharge.limit' depends on axioms: [propext, Quot.sound]
+'PeelCharge.different' depends on axioms: [propext, Quot.sound]
+'PeelCharge.owner_label' depends on axioms: [propext, Quot.sound]
+'PeelCharge.image_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelCharge.exact_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeelCharge.first_side' depends on axioms: [propext, Quot.sound]
+'PeelCharge.second_side' depends on axioms: [propext, Quot.sound]
+curvature-refute/TripleLoss.lean ac1944e0573a4fb33f2bf04b281ffd7fefc2404f251c93f94c0929a8db793588 6 OK
+'TripleLoss.account' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleLoss.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleLoss.no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleLoss.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleLoss.test_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TripleLoss.thin_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature-refute/IsolatedCore.lean 8b36f9eb2b7a739e00543572e3d7fd6c7ad94afe155cebeaa9005bf5ee603dac 8 OK
+'IsolatedCore.advance' depends on axioms: [propext, Quot.sound]
+'IsolatedCore.retreat' depends on axioms: [propext, Quot.sound]
+'IsolatedCore.confined' depends on axioms: [propext, Quot.sound]
+'IsolatedCore.self_walk' depends on axioms: [propext, Quot.sound]
+'IsolatedCore.no_full' depends on axioms: [propext, Quot.sound]
+'IsolatedCore.unique_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolatedCore.both_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IsolatedCore.factors' depends on axioms: [propext, Quot.sound]
+Group curvature-refute 32
+curvature/ExactSupport.lean c38f863c74a9515e9648792814a021a143f349fe8c560728e7477dfe836df643 3 OK
+'CurvatureExact.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureExact.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureExact.decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature/Survival.lean 01e399cf4132fff38822122f77a4837c097f3fc76e237186d7be7be481288885 3 OK
+'CurvatureSurvival.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureSurvival.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureSurvival.shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature/MovingEnds.lean 4ef3dbed0719dfa01c24677a4c79c39383d04134351d0a7906175774be0320d8 3 OK
+'CurvatureMovingEnds.twoExtra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureMovingEnds.arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureMovingEnds.rigidTime' depends on axioms: [propext, Quot.sound]
+curvature/KernelCount.lean 6143b952d9b48cb8bd7ad2348808429dccdcaf1ef05b436def5927c8ec665118 3 OK
+'CurvatureKernel.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureKernel.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureKernel.prediction' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature/Switchable.lean e848d8056941003483dd4e04e47a12d34fd200bc9d735529f0c072260491b0e1 3 OK
+'CurvatureSwitchable.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureSwitchable.uniqueMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureSwitchable.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature/TwoPoint.lean 4cedf532bf2ad362f616d026be3b1f3c4642682516dec28ff1b493bc6df228ce 4 OK
+'CurvatureTwoPoint.shifts' depends on axioms: [propext]
+'CurvatureTwoPoint.determinant' depends on axioms: [propext, Quot.sound]
+'CurvatureTwoPoint.surviving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureTwoPoint.oneGap' depends on axioms: [propext, Quot.sound]
+curvature/OnePoint.lean 05dc3e96c80001029a2069fca248216e2865ae3060e68d51d650ca5b3b2e3969 2 OK
+'CurvatureInterface.survives' depends on axioms: [propext, Quot.sound]
+'CurvatureInterface.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature/Mixed.lean c952f832d3e27ff6173402b47c08257b92f196cf99dd96f2eb029213a8964c59 3 OK
+'CurvatureMixed.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureMixed.countMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureMixed.tripleCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+curvature/Five.lean 8c0d752dc9e668ac68daa9ddab4fa0c3c0194f1e3cedff4a697864ea8f6effb2 2 OK
+'CurvatureFive.difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurvatureFive.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Group curvature 26
+Checked #print axioms: 68
