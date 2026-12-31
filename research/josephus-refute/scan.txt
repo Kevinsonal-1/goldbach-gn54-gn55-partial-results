@@ -1,0 +1,29 @@
+START k=18 M=5832 pmax=57571
+k=18 start=262144 through=524286 Wmin=33 n=480266 multiplicity=1 threshold=6 ms=18
+START k=23 M=12167 pmax=130079
+k=23 start=8388608 through=16777214 Wmin=28 n=16651808 multiplicity=1 threshold=7 ms=306
+START k=24 M=13824 pmax=149729
+k=24 start=16777216 through=33554430 Wmin=42 n=20551658 multiplicity=3 threshold=8 ms=669
+START k=25 M=15625 pmax=171539
+k=25 start=33554432 through=67108862 Wmin=42 n=59902054 multiplicity=1 threshold=8 ms=1422
+START k=26 M=17576 pmax=195047
+k=26 start=67108864 through=134217726 Wmin=43 n=122589524 multiplicity=1 threshold=8 ms=3184
+START k=27 M=19683 pmax=220873
+k=27 start=134217728 through=268435454 Wmin=45 n=247367872 multiplicity=1 threshold=9 ms=7057
+START k=28 M=21952 pmax=248861
+k=28 start=268435456 through=402653182 Wmin=47 n=388807924 multiplicity=1 threshold=9 ms=8021
+k=28 start=268435456 through=536870910 Wmin=46 n=410282078 multiplicity=2 threshold=9 ms=15935
+START k=29 M=24389 pmax=279443
+k=29 start=536870912 through=671088638 Wmin=51 n=606410932 multiplicity=1 threshold=9 ms=9197
+k=29 start=536870912 through=805306366 Wmin=50 n=706452778 multiplicity=2 threshold=9 ms=18284
+k=29 start=536870912 through=939524094 Wmin=50 n=706452778 multiplicity=4 threshold=9 ms=27159
+k=29 start=536870912 through=1073741822 Wmin=47 n=1035444196 multiplicity=1 threshold=9 ms=35980
+START k=30 M=27000 pmax=312589
+k=30 start=1073741824 through=1207959550 Wmin=55 n=1103402288 multiplicity=1 threshold=10 ms=10202
+k=30 start=1073741824 through=1342177278 Wmin=55 n=1103402288 multiplicity=3 threshold=10 ms=20278
+k=30 start=1073741824 through=1476395006 Wmin=51 n=1367584598 multiplicity=1 threshold=10 ms=30198
+k=30 start=1073741824 through=1610612734 Wmin=51 n=1367584598 multiplicity=1 threshold=10 ms=40204
+k=30 start=1073741824 through=1744830462 Wmin=51 n=1367584598 multiplicity=1 threshold=10 ms=50273
+k=30 start=1073741824 through=1879048190 Wmin=51 n=1367584598 multiplicity=1 threshold=10 ms=60304
+k=30 start=1073741824 through=2013265918 Wmin=49 n=1906230752 multiplicity=1 threshold=10 ms=70302
+k=30 start=1073741824 through=2147483646 Wmin=49 n=1906230752 multiplicity=1 threshold=10 ms=80287

@@ -1,0 +1,24 @@
+k=18 start=262144 through=524286 Wmin=33 n=480266
+k=19 start=524288 through=1048574 Wmin=35 n=810332
+k=20 start=1048576 through=2097150 Wmin=34 n=1767158
+k=21 start=2097152 through=4194302 Wmin=37 n=2360992
+k=22 start=4194304 through=8388606 Wmin=36 n=7970954
+k=23 start=8388608 through=16777214 Wmin=28 n=16651808
+k=24 start=16777216 through=33554430 Wmin=42 n=20551658
+START k=18 M=5832 pmax=57571
+k=18 start=262144 through=524286 lower=6 complete256=0 meanSteps=1984 ms=18
+independent 18 480266 33
+independent 19 810332 35
+independent 20 1767158 34
+independent 21 2360992 37
+independent 22 7970954 36
+independent 23 16651808 28
+independent 24 20551658 42
+independent 25 59902054 42
+independent 26 122589524 43
+independent 27 247367872 45
+independent 28 410282078 46
+independent 29 1035444196 47
+independent 30 1906230752 49
+checked 70368752988420 M 97336 T 1755 damaged 859 intact 896 W 1377 H [652, 53766]
+OK selected runs

@@ -1,4 +1,16 @@
-# Goldbach · GN54 圆周弦长刚性与 GN55 三层张量秩
+# Goldbach · GN53–GN55 阶段研究档案
+
+## 三题五线 · 2026-12-31
+
+[研究导读与复现](research/README.md) · [前人成果、优先性及代码归属](research/SOURCES.md) · [Lean 复编记录](research/verification.txt)
+
+* [GN53 平衡模背包](research/knapsack/README.md)　同窗三选、长等差数列空窗与任意固定对数幂的例外集上界。
+* [GN54 约瑟夫最后两席](research/josephus/README.md)　筛后图与有序因子、反例证书条件及有限检验。
+* [GN54 素数曲率链](research/curvature/README.md)　长路判据与反向屏障、两个真链实例。
+
+五题均按阶段成果归档。本次新增三题的证明边界、依赖和校验单独列在 research 目录。下文保留前两题的原有说明和复现方式。
+
+## GN54 圆周弦长刚性与 GN55 三层张量秩
 
 **阶段研究，两个原命题均未证明或反驳。** 本仓库记录可复用的 Lean 归约、有限证书和下一步需要解决的问题。未向 Goldbach 提交整题证明。研究与文档由 Kevinsonal-1 使用 Codex 辅助整理。
 
